@@ -1,0 +1,22 @@
+{%- comment -%}
+  Outputs a <source> for screens below 750px.
+  Theme asset filename wins when set, otherwise the image picker.
+{%- endcomment -%}
+{%- liquid
+  assign asset_name = mobile_image_asset | default: '' | strip
+-%}
+{%- if asset_name != blank -%}
+  <source
+    media="(max-width: 749px)"
+    srcset="{{ asset_name | asset_url }}"
+    width="1024"
+    height="1536"
+  >
+{%- elsif image_mobile != blank -%}
+  <source
+    media="(max-width: 749px)"
+    srcset="{{ image_mobile | image_url: width: 1500 }}"
+    width="{{ image_mobile.width }}"
+    height="{{ image_mobile.width | divided_by: image_mobile.aspect_ratio | round }}"
+  >
+{%- endif -%}

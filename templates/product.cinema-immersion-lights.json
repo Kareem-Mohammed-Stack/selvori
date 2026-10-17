@@ -1,0 +1,1244 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "breadcrumbs_mhcn3t": {
+          "type": "breadcrumbs",
+          "settings": {
+            "title_home": "Home",
+            "padding_top": 0,
+            "padding_top_mb": 0,
+            "padding_bottom": 0,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "testimonial_images_dwVMnc": {
+          "type": "testimonial-images",
+          "settings": {
+            "image_size": 0.8,
+            "image_space": -18,
+            "image": "shopify://shop_images/Testimonial_Image_Review_5.jpg",
+            "hide_img_2": false,
+            "image_2": "shopify://shop_images/Testimonial_Image_Review_3.jpg",
+            "hide_img_3": false,
+            "image_3": "shopify://shop_images/Testimonial_Image_Review_3.jpg",
+            "hide_img_4": false,
+            "image_4": "shopify://shop_images/Testimonial_Image_Review_1.jpg",
+            "hide_img_5": false,
+            "image_5": "shopify://shop_images/Testimonial_Image_Review_4.jpg",
+            "text_block": "<p>★★★★★ Excellent 4.8</p>",
+            "text_size": 13,
+            "text_style": "body"
+          }
+        },
+        "2fead2d5-7a3f-49d9-bacf-1d813be9861e": {
+          "type": "review",
+          "disabled": true,
+          "settings": {
+            "lrw_text": "<strong>4.8 - 1356 Reviews</strong>",
+            "text_size": 14,
+            "star_style": "star",
+            "star_size": 0.7,
+            "star_rating": 4.5,
+            "lrw_star_color": "#000000",
+            "lrw_star_color_disable": "#eeeeee",
+            "lrw_color": "#d50000",
+            "margin_top": 15,
+            "margin_bottom": 10
+          }
+        },
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "8f8d8903-27e7-4cac-99c4-ec1b60b7f309": {
+          "type": "fomo",
+          "settings": {
+            "fomo_text_before": "<strong>(x) people are looking at this!</strong>",
+            "text_style": "uppercase",
+            "text_size": 10,
+            "color_scheme": "accent-2",
+            "fomo_border_activate": false,
+            "fomo_border": 0,
+            "fomo_border_color": "#ffe7ec",
+            "pill_color": "#00d50b",
+            "fomo_min": 8,
+            "fomo_max": 16,
+            "fomo_speed": 3,
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "margin_top": 16,
+            "margin_bottom": 0
+          }
+        },
+        "promo_iRay6a": {
+          "type": "promo",
+          "disabled": true,
+          "settings": {
+            "icon": "return",
+            "icon_width": 20,
+            "content": "<p>100% Satisfaction Guaranteed</p>",
+            "font_size": 90
+          }
+        },
+        "promo_H7CMnc": {
+          "type": "promo",
+          "disabled": true,
+          "settings": {
+            "icon": "chat_bubble",
+            "icon_width": 20,
+            "content": "<p>24/7 Customer Support</p>",
+            "font_size": 90
+          }
+        },
+        "promo_MiFPrA": {
+          "type": "promo",
+          "disabled": true,
+          "settings": {
+            "icon": "lock",
+            "icon_width": 20,
+            "content": "<p>Trusted by Thousands</p>",
+            "font_size": 90
+          }
+        },
+        "promo_EhjWkh": {
+          "type": "promo",
+          "disabled": true,
+          "settings": {
+            "icon": "plant",
+            "icon_width": 20,
+            "content": "<p>Eco-Friendly Packaging</p>",
+            "font_size": 90
+          }
+        },
+        "auto_tabs_epeaKh": {
+          "type": "auto_tabs",
+          "disabled": true,
+          "settings": {
+            "tabs_color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+            "compact": false,
+            "auto_tab_heading": 13,
+            "padding_top": 16,
+            "padding_bottom": 16
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 20,
+            "badge_text_1": 13,
+            "price_first": true,
+            "badge_bg_1": "#d50000",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#d50000",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": true,
+            "shipping_hide": true,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "description_7rxnqF": {
+          "type": "description",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "disabled": true,
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "color",
+            "optionName": "Color",
+            "swatchStyle": "round",
+            "swatchSize": 30,
+            "swatchHeight": 30,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "enable_quantity_discounts": false,
+            "headline": "BUNDLE & SAVE",
+            "txt_size_head_qb": 18,
+            "sub_headline": "This offer is for limited time only",
+            "txt_size_subhead_qb": 12,
+            "background_top_qb": "#ffffff",
+            "background_top_text_qb": "#212121",
+            "background_qb": "#ffffff",
+            "border_qb": "#000000",
+            "check_bg_qb": "#e9ecef",
+            "check_border_qb": "#000000",
+            "check_dot": "#000000",
+            "hover_bg_qb": "#ffffff",
+            "hover_border_qb": "#000000",
+            "badge_qb": "#000000",
+            "badge_qb_text": "#ffffff",
+            "compare_price": "#000000",
+            "qb_border_wd": 2,
+            "qb_border": 4,
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "preselected": "option_1",
+            "display_badge": "none",
+            "badge_text": "Most Popular",
+            "option_1_quantity": 1,
+            "option_1_label": "",
+            "option_1_benefit": "",
+            "option_1_caption": "You save [amount]",
+            "option_1_discount_type": "none",
+            "option_1_percentage_off": 0,
+            "option_1_fixed_amount_off": "0",
+            "option_2_quantity": 2,
+            "option_2_label": "",
+            "option_2_benefit": "",
+            "option_2_caption": "Only [item_price] per Item",
+            "option_2_discount_type": "none",
+            "option_2_percentage_off": 0,
+            "option_2_fixed_amount_off": "0",
+            "option_3_quantity": 3,
+            "option_3_label": "",
+            "option_3_benefit": "",
+            "option_3_caption": "You save [amount]",
+            "option_3_discount_type": "none",
+            "option_3_percentage_off": 0,
+            "option_3_fixed_amount_off": "0",
+            "option_4_quantity": 4,
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_caption": "You save [amount]",
+            "option_4_discount_type": "none",
+            "option_4_percentage_off": 0,
+            "option_4_fixed_amount_off": "0"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_full_button": true,
+            "lm_main_button": "#000000",
+            "lm_main_button_gr": "",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "soft",
+            "show_gift_card_recipient": true,
+            "skip_cart": true,
+            "cart_text": ""
+          }
+        },
+        "payment_DhF6nK": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "promo_slide_8CpDYK": {
+          "type": "promo-slide",
+          "disabled": true,
+          "settings": {
+            "block_heading": "Nourished and youthful!",
+            "text_1": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store. ★★★★★</p>",
+            "show_slide_2": true,
+            "block_heading_2": "Smooth and refreshed.",
+            "text_2": "<p>This product has transformed my skin! It’s never felt so smooth and refreshed.</p>",
+            "show_slide_3": true,
+            "block_heading_3": "Game-changer",
+            "text_3": "<p>A game-changer for my skincare routine. My complexion is brighter and clearer.</p>",
+            "color_scheme": "accent-2",
+            "slide_padding": 20,
+            "show_border": true,
+            "border_color": "#e4e4e4",
+            "slide_wrapper_radius": 6,
+            "slide_img_size": 60,
+            "slide_img_radius": 100,
+            "head_size": 12,
+            "text_size": 12,
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "background-1",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING GLOBLY</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>30 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 Customer Support</strong>"
+          }
+        },
+        "collapsible_tab_NENjgt": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Product Specifications",
+            "icon": "clipboard",
+            "content": "<ul><li><strong>App Control</strong>: Bluetooth-enabled TV LED backlight with app for easy control.</li><li><strong>Input Voltage</strong>: USB 5V for convenient power supply.</li><li><strong>LED Type</strong>: 5050 LED lamp beads for vibrant lighting.</li><li><strong>Chip Model</strong>: WS2811 RGBIC for smooth color transitions.</li><li><strong>LED Count</strong>: 30 LED beads per meter, providing bright and rich lighting.</li><li><strong>Lumens per LED</strong>: 14 lumens for optimal brightness.</li><li><strong>Beam Angle</strong>: 120-degree wide-angle light spread.</li><li><strong>Color Temperature</strong>: RGB-IC lighting for vibrant color effects.</li></ul>",
+            "page": ""
+          }
+        },
+        "d3e392fa-572e-4895-a7d3-dd12277627ff": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "What’s in the Box?",
+            "icon": "box",
+            "content": "<ul><li><strong>Color Picking Sensor Camera</strong></li><li><strong>RGB LED</strong> <strong>Strip Light</strong></li><li><strong>Connection Cable</strong></li><li><strong>Remote Controller</strong></li><li><strong>Instructions Manual</strong></li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_qHQx7f": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Global Tracked Shipping",
+            "icon": "truck",
+            "content": "<p>Get <strong>Free Tracked Worldwide Shipping</strong> on all orders, with an estimated delivery of 6-12 business days after shipment.</p><p>Order processing usually takes just 1 business day before shipment.</p>",
+            "page": ""
+          }
+        },
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Love It Or Your Money Back",
+            "icon": "heart",
+            "content": "<p>Here at <strong>Trendora</strong>, we are so confident in our products that if you are still not satisfied with your <strong>Cinema Immersion TV Backlight</strong> after <strong>30 days</strong>, simply return it, and we'll <strong>process your refund without any hassle</strong>.</p><p>Seriously, we're committed to ensuring you get the product you deserve.</p>",
+            "page": ""
+          }
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "breadcrumbs_mhcn3t",
+        "testimonial_images_dwVMnc",
+        "2fead2d5-7a3f-49d9-bacf-1d813be9861e",
+        "title_JizAxD",
+        "8f8d8903-27e7-4cac-99c4-ec1b60b7f309",
+        "promo_iRay6a",
+        "promo_H7CMnc",
+        "promo_MiFPrA",
+        "promo_EhjWkh",
+        "auto_tabs_epeaKh",
+        "price",
+        "description_7rxnqF",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "payment_DhF6nK",
+        "promo_slide_8CpDYK",
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3",
+        "collapsible_tab_NENjgt",
+        "d3e392fa-572e-4895-a7d3-dd12277627ff",
+        "collapsible_tab_qHQx7f",
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998",
+        "share"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": false,
+        "color_scheme": "",
+        "show_container": true,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#744c26",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": true,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#000000",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "ebd38537-357b-4b9d-94d3-8480c1f8694b": {
+      "type": "random-number",
+      "settings": {
+        "layout": "full_bleed",
+        "color_scheme": "background-2",
+        "pill_color": "#0fd68f",
+        "fomo_border": 6,
+        "fomo_border_color": "#744c26",
+        "fomo_min": 8,
+        "fomo_max": 16,
+        "fomo_speed": 3,
+        "fomo_text_before": "<strong>[Limited stock]</strong>",
+        "number_bold": true,
+        "fomo_text_after": "Peoples are checking out right now",
+        "text_alignment": "center",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "41eff030-bfe6-4439-9af3-bc24e7cb0559": {
+      "type": "custom-fonts",
+      "blocks": {
+        "abd19213-10d7-45b5-b8e0-532450e7ddab": {
+          "type": "image",
+          "settings": {
+            "name": "customfont",
+            "custom_font_weight": "none",
+            "custom_font_style": "none",
+            "custom_font_url": "",
+            "apply_h1": true,
+            "apply_h2": true,
+            "apply_h3": true,
+            "apply_h4": true,
+            "apply_h5": true,
+            "apply_h6": true,
+            "apply_span": true,
+            "apply_p": true,
+            "apply_custom": ""
+          }
+        }
+      },
+      "block_order": [
+        "abd19213-10d7-45b5-b8e0-532450e7ddab"
+      ],
+      "disabled": true,
+      "settings": {
+        "enable": true
+      }
+    },
+    "multicolumn_ax9CUA": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_dMrDj9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/61EJKW_G6FL_2.webp",
+            "title": "⭐⭐⭐⭐⭐",
+            "text": "<p>“A great product to have to boost your viewing pleasures on your TV. The syncing colors give that extra pop and makes everything you watch feel brand new. I was just watching movie trailers of movies I’ve already seen and it felt like a whole new movie to me. Installation was easy. Nothing complicated about that.“</p><p><strong>- Emily R.</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_JWe3FX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1ce98391-1eff-54c6-bafd-68d6d0b1b3ed_2.webp",
+            "title": "⭐⭐⭐⭐⭐",
+            "text": "<p>“As a renter, I’ve struggled to personalize my space without making permanent changes. Wall art just didn’t cut it. But this backlight made my living room look straight up futuristic and movie nights feel like an event.”</p><p><strong>- David C.</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_EjHHAp": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/bbe548fb-fff3-51cc-98b6-7d9ec531e32b_2.webp",
+            "title": "⭐⭐⭐⭐⭐",
+            "text": "<p>Setup was super easy, and I love that everything runs from my phone. I was worried it would feel techy or complicated, but it’s actually really intuitive. My friends are already asking where they can get one for their own homes!”</p><p><strong>- Tony F.</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_gNm7wc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/de4ca55f-9914-56dc-857a-34bcdc95c5e9_2.webp",
+            "title": "⭐⭐⭐⭐⭐",
+            "text": "<p>“Took a few tries to calibrate, but once it clicked, it was magical. Watching movies with this light behind the screen is a whole new experience. Every scene feels bigger and more alive. It honestly transforms my living room into a mini theater. Totally worth it for the vibe alone.”<br/><br/><strong>- Daniel W.</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_hkqANj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2563bd46-8c61-5758-b03c-fc5050b0fd4a_2.avif",
+            "title": "⭐⭐⭐⭐⭐",
+            "text": "<p>“So far pretty good. I love how it adds to the atmosphere of watching movies way more than I anticipated! The TV looks larger with the lights behind it, and with a 75” it feels like I’m at the theatre lol. It’s wild how such a simple setup makes the whole room feel more alive. Like the movie is spilling out into my space.“<br/><br/><strong>- Linda H.</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_dMrDj9",
+        "column_JWe3FX",
+        "column_EjHHAp",
+        "column_gNm7wc",
+        "column_hkqANj"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "See why 15,000+ customers LOVE their Cinema Immersion TV Backlight",
+        "heading_size": "h1",
+        "heading_center": "center",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 5,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "navigation_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_XbNBGQ": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XTnDVP": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Enhance your TV experience with Cinema Immersion TV Backlight. Syncs with your screen for vibrant, dynamic lighting—perfect for movies, gaming, and more. Easy setup and app control.",
+            "heading_size": "h1"
+          }
+        },
+        "text_qeMC9w": {
+          "type": "text",
+          "settings": {
+            "text": "<h2><strong>Enhance your TV experience with Cinema Immersion TV Backlight. Syncs with your screen for vibrant, dynamic lighting—perfect for movies, gaming, and more. Easy setup and app control.</strong></h2>"
+          }
+        },
+        "button_bhG3BG": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XTnDVP",
+        "text_qeMC9w",
+        "button_bhG3BG"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 12,
+        "padding_bottom": 12
+      }
+    },
+    "image_with_text_KnRfUR": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_8Ugf4E": {
+          "type": "heading",
+          "settings": {
+            "heading": "Transform Any Room into a Cinematic Paradise!",
+            "heading_size": "h1"
+          }
+        },
+        "text_K6mrJp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tired of watching epic movies or gaming in a room that feels... flat?<br/><br/>Your screen may be vibrant, but without immersive lighting, the atmosphere falls short - and for renters, decorating with permanent fixtures isn’t even an option. That’s where our <strong>Cinema Immersion TV Backlight </strong>steps in.<br/><br/>With real-time camera sync, it mirrors your screen’s colors to flood your space with dynamic, mood-matching light.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_pp3qRw": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP NOW",
+            "button_link": "shopify://products/cinema-immersion-lights",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_8Ugf4E",
+        "text_K6mrJp",
+        "button_pp3qRw"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Nemo1_2.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "center",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_j7zxWc": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_iec489": {
+          "type": "heading",
+          "settings": {
+            "heading": "Turn TV Time into a Full Sensory Experience!",
+            "heading_size": "h1"
+          }
+        },
+        "text_UqFwPW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Don’t just watch - <strong>feel it</strong>. Our <strong>Cinema Immersion TV Backlight</strong> extends on-screen action into your room with real-time, color-matching lights. Every explosion, sunset, or boss fight spills into your space, pulling you deeper into the moment like never before.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_8qPbDU": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP NOW",
+            "button_link": "shopify://products/cinema-immersion-lights",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_iec489",
+        "text_UqFwPW",
+        "button_8qPbDU"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ImageGIF_2.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "center",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_K7DkyP": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_rYMA9m": {
+          "type": "heading",
+          "settings": {
+            "heading": "Next-Level Immersion Starts Here",
+            "heading_size": "h1"
+          }
+        },
+        "text_wDt6Wd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Watch your screen explode with color in real time — synced lighting that pulls you into every scene, beat, and battle. Whether you're gaming, streaming, or vibing to music, every frame becomes an experience you can see and feel.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_kV9XDc": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP NOW",
+            "button_link": "shopify://products/cinema-immersion-lights",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rYMA9m",
+        "text_wDt6Wd",
+        "button_kV9XDc"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/GIFNetflix.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "center",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "wave_dQ7Wn3": {
+      "type": "wave",
+      "disabled": true,
+      "name": "Wave",
+      "settings": {
+        "wave_height": 300,
+        "wave_curvature": 250,
+        "wave_style": "less",
+        "wave_side": "0",
+        "animation": true,
+        "animation_duration": 5,
+        "background_color": "#ffffff",
+        "wave_color": "#000000",
+        "margin_top": -100,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 0,
+        "full_width": true,
+        "content_width": 120
+      }
+    },
+    "multicolumn_PcXJGF": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_NHeVGX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/projector_3.avif",
+            "title": "Real-Time Screen Sync",
+            "text": "<p>Lights match exactly what’s happening on-screen. Whether you're watching a thriller or playing your favorite game, your room becomes an extension of your screen.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_yRRYmG": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/iphone_1.webp",
+            "title": "App-Controlled with Dynamic Modes",
+            "text": "<p>Control everything from your phone with modes like TV Sync, Music, Custom Colors, Game Mode, and more - tailored lighting at your fingertips.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_c6xYdY": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/home_3.avif",
+            "title": "Non-Damaging & Renter-Friendly",
+            "text": "<p>Includes strong adhesive, damage-free setup - no tools, no marks. Perfect for anyone who wants the freedom to upgrade their space without permanent changes.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_NHeVGX",
+        "column_yRRYmG",
+        "column_c6xYdY"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Why TV Backlight Kit is a Must-Have!",
+        "heading_size": "h1",
+        "heading_center": "center",
+        "image_width": "forth",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "background-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "navigation_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "wave_dH4Jqc": {
+      "type": "wave",
+      "disabled": true,
+      "name": "Wave",
+      "settings": {
+        "wave_height": 300,
+        "wave_curvature": 250,
+        "wave_style": "less",
+        "wave_side": "180",
+        "animation": true,
+        "animation_duration": 5,
+        "background_color": "#ffffff",
+        "wave_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": -100,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 0,
+        "full_width": true,
+        "content_width": 120
+      }
+    },
+    "lumin_hero_kHYr3z": {
+      "type": "lumin-hero",
+      "blocks": {
+        "hero_AEDJRc": {
+          "type": "hero",
+          "settings": {
+            "image": "shopify://shop_images/SpidermanGIF_2.webp",
+            "use_video": false,
+            "main_image_width": 440,
+            "show_1": true,
+            "image_1": "shopify://shop_images/smart-tv_2.webp",
+            "head_1": "TV Sync Mode",
+            "text_1": " Lights react to your screen in real-time for total immersion.",
+            "show_2": true,
+            "image_2": "shopify://shop_images/game_2.webp",
+            "head_2": "Game Mode",
+            "text_2": "Elevates your gameplay with lighting that matches the action.",
+            "show_3": true,
+            "image_3": "shopify://shop_images/song_2.webp",
+            "head_3": "Music Mode",
+            "text_3": "Syncs with your tunes for a rhythmic vibe.",
+            "show_4": true,
+            "image_4": "shopify://shop_images/customize_2.webp",
+            "head_4": "Custom Mode",
+            "text_4": "Adjust colors and brightness to your liking for the perfect mood.",
+            "show_5": false,
+            "head_5": "Heading",
+            "text_5": "Some descriptive text for your collection. For better alignment, it is better to use text in several lines.",
+            "show_6": false,
+            "head_6": "Heading",
+            "text_6": "Some descriptive text for your collection. For better alignment, it is better to use text in several lines."
+          }
+        }
+      },
+      "block_order": [
+        "hero_AEDJRc"
+      ],
+      "name": "Lumin Hero",
+      "settings": {
+        "color_scheme": "",
+        "color_scheme_2": "",
+        "title": "<strong>Customizable Modes for Every Moment</strong>",
+        "heading_size": "h1",
+        "column_alignment": "center",
+        "column_alignment_dt": "center",
+        "column_alignment_mb": "center",
+        "head_text": "<strong> </strong>",
+        "feature_image": 60,
+        "feature_image_mb": 40,
+        "gap_section_top": 20,
+        "gap_section_bottom": 20,
+        "pad_section_top": 25,
+        "pad_section_bottom": 0
+      }
+    },
+    "wave_wAhfjT": {
+      "type": "wave",
+      "disabled": true,
+      "name": "Wave",
+      "settings": {
+        "wave_height": 300,
+        "wave_curvature": 250,
+        "wave_style": "less",
+        "wave_side": "0",
+        "animation": true,
+        "animation_duration": 5,
+        "background_color": "#ffffff",
+        "wave_color": "#000000",
+        "margin_top": -100,
+        "margin_bottom": 0,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 0,
+        "full_width": true,
+        "content_width": 120
+      }
+    },
+    "rich_text_Y3DJqM": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_AryV7t": {
+          "type": "heading",
+          "settings": {
+            "heading": "30-Day Money Back Guarantee",
+            "heading_size": "h1"
+          }
+        },
+        "text_kaE3zY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If your screen time doesn’t feel more immersive, vibrant, and unforgettable - <strong>we’ll refund you</strong>. No questions asked. No hassle. Just the promise of better vibes, brighter moments, and a transformed space. Your satisfaction is our priority, and we’re confident you’ll love the upgrade.</p>"
+          }
+        },
+        "button_d3iUEH": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP NOW",
+            "button_link": "shopify://products/cinema-immersion-lights",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_AryV7t",
+        "text_kaE3zY",
+        "button_d3iUEH"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 12,
+        "padding_bottom": 12
+      }
+    },
+    "wave_Y8ndwU": {
+      "type": "wave",
+      "disabled": true,
+      "name": "Wave",
+      "settings": {
+        "wave_height": 300,
+        "wave_curvature": 250,
+        "wave_style": "less",
+        "wave_side": "180",
+        "animation": true,
+        "animation_duration": 5,
+        "background_color": "#ffffff",
+        "wave_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": -100,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_horizontal": 0,
+        "padding_horizontal_mobile": 0,
+        "full_width": true,
+        "content_width": 120
+      }
+    },
+    "lumin_review_8EHAak": {
+      "type": "Lumin-review",
+      "blocks": {
+        "review_atbEdY": {
+          "type": "review",
+          "settings": {
+            "star_rating": 5,
+            "name_text": "John D.",
+            "date_text": "January 2025",
+            "review_head": "",
+            "review_text": "\"The TV Sync Backlight completely transformed my movie nights! The lighting syncs perfectly with what’s on the screen, making everything feel more immersive. Highly recommend!\"",
+            "like_size": 56,
+            "dislike_size": 0,
+            "feature_font_size": 16
+          }
+        },
+        "review_69rGQa": {
+          "type": "review",
+          "settings": {
+            "star_rating": 5,
+            "name_text": "Gary P.",
+            "date_text": "January 2025",
+            "review_head": "",
+            "review_text": "\"Great product! Easy to install, and the app control is a nice touch. The colors are vibrant and perfect for gaming, but I wish it had a bit more customization for brightness.\"",
+            "like_size": 37,
+            "dislike_size": 0,
+            "feature_font_size": 16
+          }
+        },
+        "review_mmwK9n": {
+          "type": "review",
+          "settings": {
+            "star_rating": 5,
+            "name_text": "Nick F.",
+            "date_text": "February 2025",
+            "review_head": "",
+            "review_text": "\"I love how the TV Backlight adds an extra level of excitement to my TV time. It makes watching movies feel like a cinema experience right at home!\"",
+            "like_size": 26,
+            "dislike_size": 0,
+            "feature_font_size": 16
+          }
+        },
+        "review_Q4wjiT": {
+          "type": "review",
+          "settings": {
+            "star_rating": 5,
+            "name_text": "Shirley H.",
+            "date_text": "March 2025",
+            "review_head": "",
+            "review_text": "\"This product works exactly as advertised. Installation was a breeze, and the lighting effects are fantastic. It would be awesome if there were more preset themes for different types of content.\"",
+            "like_size": 81,
+            "dislike_size": 0,
+            "feature_font_size": 16
+          }
+        },
+        "review_L9RJxn": {
+          "type": "review",
+          "settings": {
+            "star_rating": 5,
+            "name_text": "Aaron L.",
+            "date_text": "April 2025",
+            "review_head": "",
+            "review_text": "\"Amazing addition to my TV setup! The backlight is so easy to set up and works flawlessly. Perfect for both gaming and watching shows. A must-have!\"",
+            "like_size": 22,
+            "dislike_size": 0,
+            "feature_font_size": 16
+          }
+        }
+      },
+      "block_order": [
+        "review_atbEdY",
+        "review_69rGQa",
+        "review_mmwK9n",
+        "review_Q4wjiT",
+        "review_L9RJxn"
+      ],
+      "name": "Lumin Review",
+      "settings": {
+        "editing": true,
+        "color_scheme": "",
+        "header_text": "what our customers say about us",
+        "show_top": true,
+        "rating_text": "4.8",
+        "rating_range": 4.5,
+        "rating_count": "",
+        "review_column_mobile": "1",
+        "review_column_tab": "1",
+        "review_column_desk": "1",
+        "review_load": "4",
+        "load_text": "Load More",
+        "rw_img_size": 140,
+        "rw_img_radius": 0,
+        "block_name_size": 20,
+        "date_size": 16,
+        "block_head_size": 20,
+        "block_text_size": 14,
+        "star_style": "star_bg",
+        "star_size": 1,
+        "feature_svg_color": "#dff80b",
+        "inactive_star_color": "#e2e2e2",
+        "show_border": true,
+        "rw_border": "#f2f2f2",
+        "border_radius": 0,
+        "section_bg3": "#000000",
+        "section_bg2": "#1154f6",
+        "verify_text": "Verified Buyer",
+        "review_bg": "#ffffff",
+        "feature_acc_color": "#000000",
+        "review_pd": 20,
+        "review_pd_m": 20,
+        "show_footer": true,
+        "show_product": true,
+        "like_text": "Was this helpful?",
+        "rw_margin": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_3UiDhf": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_U8zDz7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does it really sync in real-time?",
+            "icon": "none",
+            "row_content": "<p>Yes! The camera continuously reads your screen and adjusts the lighting in real-time to match what’s on your display. Whether you're watching movies, gaming, or listening to music, the lighting adapts instantly to enhance the immersion and create a dynamic environment.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_QNi4hr": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I still use it without damaging my wall or TV?",
+            "icon": "none",
+            "row_content": "<p>Absolutely! The LED backlight uses a strong removable adhesive that won’t leave any marks or residue on your walls or TV. It's perfect for renters or anyone who wants flexibility.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_4b3NeT": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible rowIs it hard to install?",
+            "icon": "none",
+            "row_content": "<p>Not at all! Installation is quick and easy - most users set it up in under 15 minutes. Our app will guide you through each step, from mounting the lights to syncing them with your TV. No technical expertise is required, just plug it in and go!</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_GVMWKA": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if I don’t like how the camera looks?",
+            "icon": "none",
+            "row_content": "<p>The camera is designed to be minimal and sleek, but if you prefer a less visible look, it can be mounted discreetly to blend into your setup. You can place it in a way that keeps it out of sight while still providing accurate color syncing.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_jrHLGw": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I control it?",
+            "icon": "none",
+            "row_content": "<p>You control everything through our free mobile app. The app lets you easily switch between modes (like Movie, Gaming, Music), adjust brightness, and customize your lighting. It’s all right at your fingertips.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_YwhPpB": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is it worth it compared to cheaper LED strips?",
+            "icon": "none",
+            "row_content": "<p>Absolutely! Cheaper LED strips don’t offer the real-time syncing, customization, or immersive lighting that our product does. Many of them also have adhesive issues or lack modes for different activities. Our TV Backlight kit is built for quality and delivers a superior experience every time.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_cbxYV9": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if I change my mind?",
+            "icon": "none",
+            "row_content": "<p>We’ve got you covered with our 30-Day Cinematic Guarantee. If you’re not completely satisfied, return it within 90 days for a full refund - no questions asked. You can shop with peace of mind knowing we stand behind our product</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_U8zDz7",
+        "collapsible_row_QNi4hr",
+        "collapsible_row_4b3NeT",
+        "collapsible_row_GVMWKA",
+        "collapsible_row_jrHLGw",
+        "collapsible_row_YwhPpB",
+        "collapsible_row_cbxYV9"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": true,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "1755084724d90f8696": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "ebd38537-357b-4b9d-94d3-8480c1f8694b",
+    "41eff030-bfe6-4439-9af3-bc24e7cb0559",
+    "multicolumn_ax9CUA",
+    "rich_text_XbNBGQ",
+    "image_with_text_KnRfUR",
+    "image_with_text_j7zxWc",
+    "image_with_text_K7DkyP",
+    "wave_dQ7Wn3",
+    "multicolumn_PcXJGF",
+    "wave_dH4Jqc",
+    "lumin_hero_kHYr3z",
+    "wave_wAhfjT",
+    "rich_text_Y3DJqM",
+    "wave_Y8ndwU",
+    "lumin_review_8EHAak",
+    "collapsible_content_3UiDhf",
+    "related-products",
+    "1755084724d90f8696"
+  ]
+}

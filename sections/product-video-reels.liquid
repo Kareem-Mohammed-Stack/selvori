@@ -1,0 +1,369 @@
+{%- liquid
+  assign reels = section.blocks | where: 'type', 'video'
+  assign count = reels.size | at_most: 4 | at_least: 1
+-%}
+
+{%- if reels.size > 0 -%}
+  {%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+    .video-reels__header {
+      text-align: center;
+      max-width: 68rem;
+      margin: 0 auto 3.2rem;
+    }
+    .video-reels__caption {
+      margin: 0 0 1rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: {{ section.settings.accent_color }};
+    }
+    .video-reels__heading {
+      margin: 0 0 1.2rem;
+    }
+    .video-reels__text {
+      margin: 0;
+    }
+    #VideoReels-{{ section.id }} .video-reels__grid {
+      display: grid;
+      grid-template-columns: repeat({{ count }}, minmax(0, 1fr));
+      gap: 2rem;
+      max-width: calc({{ count }} * {{ section.settings.video_width }}rem + ({{ count | minus: 1 }} * 2rem));
+      margin: 0 auto;
+    }
+    .video-reels__item {
+      position: relative;
+      aspect-ratio: 9 / 16;
+      border-radius: {{ section.settings.radius }}px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 1.4rem 3rem rgba(0, 0, 0, 0.1);
+    }
+    .video-reels__item video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .video-reels__sound {
+      position: absolute;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      width: 3.8rem;
+      height: 3.8rem;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(255, 255, 255, 0.92);
+      color: #1f1d24;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 0;
+      box-shadow: 0 0.4rem 1.2rem rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease;
+    }
+    .video-reels__sound:hover {
+      transform: scale(1.06);
+    }
+    .video-reels__sound svg {
+      width: 1.8rem;
+      height: 1.8rem;
+    }
+    .video-reels__sound .icon-on,
+    .video-reels__item.is-unmuted .video-reels__sound .icon-off {
+      display: none;
+    }
+    .video-reels__item.is-unmuted .video-reels__sound .icon-on {
+      display: block;
+    }
+    .video-reels__label {
+      position: absolute;
+      left: 1.2rem;
+      bottom: 1.2rem;
+      right: 6rem;
+      color: #fff;
+      font-size: 1.3rem;
+      font-weight: 600;
+      text-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.6);
+      pointer-events: none;
+    }
+    @media screen and (max-width: 749px) {
+      #VideoReels-{{ section.id }} .video-reels__grid {
+        {%- if reels.size == 1 -%}
+          grid-template-columns: minmax(0, 1fr);
+          max-width: 30rem;
+        {%- else -%}
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          max-width: none;
+        {%- endif -%}
+        gap: 1.2rem;
+      }
+      .video-reels__sound {
+        width: 3.2rem;
+        height: 3.2rem;
+        right: 0.8rem;
+        bottom: 0.8rem;
+      }
+      .video-reels__label {
+        font-size: 1.1rem;
+        left: 0.8rem;
+        bottom: 0.9rem;
+        right: 4.6rem;
+      }
+    }
+  {%- endstyle -%}
+
+  <div
+    id="VideoReels-{{ section.id }}"
+    class="video-reels color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding"
+  >
+    <div class="page-width">
+      {%- if section.settings.caption != blank or section.settings.heading != blank or section.settings.text != blank -%}
+        <div class="video-reels__header">
+          {%- if section.settings.caption != blank -%}
+            <p class="video-reels__caption">{{ section.settings.caption | escape }}</p>
+          {%- endif -%}
+          {%- if section.settings.heading != blank -%}
+            <h2 class="video-reels__heading inline-richtext {{ section.settings.heading_size }}">{{ section.settings.heading }}</h2>
+          {%- endif -%}
+          {%- if section.settings.text != blank -%}
+            <div class="video-reels__text rte">{{ section.settings.text }}</div>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+
+      <div class="video-reels__grid">
+        {%- for block in reels -%}
+          {%- liquid
+            assign file = block.settings.video_asset | strip
+            assign poster = block.settings.poster_asset | strip
+          -%}
+          {%- if file != blank -%}
+            <div class="video-reels__item" {{ block.shopify_attributes }}>
+              <video
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                {% if poster != blank %}poster="{{ poster | asset_url }}"{% endif %}
+                aria-label="{{ block.settings.label | default: section.settings.heading | strip_html | escape }}"
+              >
+                <source src="{{ file | asset_url }}" type="video/mp4">
+              </video>
+              {%- if block.settings.label != blank -%}
+                <span class="video-reels__label">{{ block.settings.label | escape }}</span>
+              {%- endif -%}
+              {%- if section.settings.show_sound_toggle -%}
+                <button type="button" class="video-reels__sound" aria-label="Unmute video" aria-pressed="false">
+                  <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M11 5 6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/>
+                  </svg>
+                  <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/>
+                  </svg>
+                </button>
+              {%- endif -%}
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+
+  {%- if section.settings.show_sound_toggle -%}
+    <script>
+      (function () {
+        var root = document.getElementById('VideoReels-{{ section.id }}');
+        if (!root) return;
+        var items = root.querySelectorAll('.video-reels__item');
+        items.forEach(function (item) {
+          var video = item.querySelector('video');
+          var btn = item.querySelector('.video-reels__sound');
+          if (!video || !btn) return;
+          btn.addEventListener('click', function () {
+            var unmute = video.muted;
+            if (unmute) {
+              // Only one clip with sound at a time
+              items.forEach(function (other) {
+                var v = other.querySelector('video');
+                var b = other.querySelector('.video-reels__sound');
+                if (v && v !== video) {
+                  v.muted = true;
+                  other.classList.remove('is-unmuted');
+                  if (b) { b.setAttribute('aria-pressed', 'false'); b.setAttribute('aria-label', 'Unmute video'); }
+                }
+              });
+            }
+            video.muted = !unmute;
+            item.classList.toggle('is-unmuted', unmute);
+            btn.setAttribute('aria-pressed', unmute ? 'true' : 'false');
+            btn.setAttribute('aria-label', unmute ? 'Mute video' : 'Unmute video');
+            if (video.paused) video.play().catch(function () {});
+          });
+        });
+
+        if ('IntersectionObserver' in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              var v = entry.target;
+              if (entry.isIntersecting) { v.play().catch(function () {}); } else { v.pause(); }
+            });
+          }, { threshold: 0.25 });
+          root.querySelectorAll('video').forEach(function (v) { io.observe(v); });
+        }
+      })();
+    </script>
+  {%- endif -%}
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Video reels (assets)",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer", "custom.popup"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Plays MP4 files uploaded to the theme's assets folder. Enter the exact filename, e.g. my-video.mp4."
+    },
+    {
+      "type": "text",
+      "id": "caption",
+      "label": "Caption",
+      "default": "See It In Action"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Real Coverage. Real Time."
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "range",
+      "id": "video_width",
+      "min": 20,
+      "max": 44,
+      "step": 2,
+      "unit": "rem",
+      "label": "Max width per video (desktop)",
+      "default": 32
+    },
+    {
+      "type": "range",
+      "id": "radius",
+      "min": 0,
+      "max": 32,
+      "step": 2,
+      "unit": "px",
+      "label": "Corner radius",
+      "default": 16
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sound_toggle",
+      "label": "Show sound toggle",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#aa336a"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 48
+    }
+  ],
+  "blocks": [
+    {
+      "type": "video",
+      "name": "Video",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "text",
+          "id": "video_asset",
+          "label": "Video filename (assets)",
+          "info": "MP4 file in the theme assets folder."
+        },
+        {
+          "type": "text",
+          "id": "poster_asset",
+          "label": "Poster image filename (assets)",
+          "info": "Optional. Shown before the video loads."
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Overlay label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Video reels (assets)",
+      "blocks": [
+        { "type": "video" },
+        { "type": "video" }
+      ]
+    }
+  ]
+}
+{% endschema %}

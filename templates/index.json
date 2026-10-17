@@ -1,0 +1,705 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "8501c1ae-8c44-4ae6-9462-f5b4f385fe40": {
+      "type": "slideshow",
+      "name": "Hero slideshow",
+      "blocks": {
+        "template--21513975202099__8501c1ae-8c44-4ae6-9462-f5b4f385fe40-slide-1": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM_4.jpg",
+            "image_mob": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM_4.jpg",
+            "mobile_image_asset": "hero-slideshow-mobile.jpg",
+            "caption": "",
+            "block_cap_size": 20,
+            "cap_color": "#000000",
+            "heading": "",
+            "block_head_size-2": 64,
+            "block_head_size-mobile": 36,
+            "block_head_line": 1,
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://products/dr-melaxin-collagen-boost-set",
+            "link-2": "shopify://products/dr-melaxin-collagen-boost-set",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "background-1",
+            "text_alignment_mobile": "center",
+            "mobile_box_align": "center",
+            "mobile_text_spacing": 0
+          }
+        }
+      },
+      "block_order": [
+        "template--21513975202099__8501c1ae-8c44-4ae6-9462-f5b4f385fe40-slide-1"
+      ],
+      "settings": {
+        "layout": "full_bleed",
+        "banner_border": 0,
+        "slide_height": "adapt_image",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "hide_navigation": false,
+        "change_slides_speed": 5,
+        "show_text_below": false,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "rich_text_qQUy8k": {
+      "type": "rich-text",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 56,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_VftXBe": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_DHqWrr": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_DHqWrr"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM_3.jpg",
+        "mobile_image_asset": "banner-01-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "image_banner_rLf9qw": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_kqnW8w": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_kqnW8w"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM_2_aef26e68-f3c8-4f49-8fa8-ba1259fe7e3e.jpg",
+        "mobile_image_asset": "banner-02-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "image_banner_TiXkHf": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_CPcKWt": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_CPcKWt"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM.jpg",
+        "mobile_image_asset": "banner-03-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "image_banner_EPGKtP": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_6Ndy9T": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_6Ndy9T"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM_1.jpg",
+        "mobile_image_asset": "banner-04-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "1782055132d55ff9c0": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_2e8114c_ET6xpt": {
+          "type": "ai_gen_block_2e8114c",
+          "settings": {
+            "end_date": "2026-12-31",
+            "end_time": "23:59:59",
+            "show_days": false,
+            "show_hours": true,
+            "show_minutes": true,
+            "show_seconds": true,
+            "heading": "Limited time offer",
+            "subheading": "Hurry! Sale ends soon",
+            "expired_message": "This offer has ended",
+            "days_label": "",
+            "hours_label": "HRS",
+            "minutes_label": "MINS",
+            "seconds_label": "SECS",
+            "label_transform": "uppercase",
+            "desktop_width_percent": 100,
+            "text_alignment": "center",
+            "timer_gap": 15,
+            "padding_vertical": 30,
+            "padding_horizontal": 20,
+            "border_radius": 8,
+            "heading_size": 28,
+            "heading_spacing": 16,
+            "heading_color": "#000000",
+            "subheading_size": 16,
+            "subheading_spacing": 20,
+            "subheading_color": "#ffffff",
+            "number_size": 105,
+            "number_font_size": 52,
+            "number_border_radius": 8,
+            "number_border_width": 2,
+            "number_background": "#720908",
+            "number_color": "#eaae32",
+            "number_border_color": "#f8c969",
+            "unit_min_width": 80,
+            "label_size": 14,
+            "label_spacing": 8,
+            "label_color": "#000000",
+            "background_color": "#dfa7a5",
+            "expired_message_size": 20,
+            "expired_message_color": "#d50000"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_2e8114c_ET6xpt"
+      ],
+      "settings": {}
+    },
+    "962d8799-4c96-4dff-a9b1-1d205810a85c": {
+      "type": "lumin-grids",
+      "disabled": true,
+      "settings": {
+        "video_border": 0,
+        "zoom_hover": true,
+        "loading_color": "#f2f2f2",
+        "grid_gap": 8,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 36,
+        "margin_top": 0,
+        "margin_bottom": 40
+      }
+    },
+    "c18aac23-6734-44b2-9bac-a12c89451461": {
+      "type": "rich-text",
+      "blocks": {
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Reviews and Ratings",
+            "heading_size": "h1"
+          }
+        },
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-text-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Display customer reviews and ratings to highlight the experiences of previous buyers. Make sure to include star ratings, written reviews, and the option for visitors to leave their feedback.</p>"
+          }
+        },
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-button-1": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-heading-1",
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-text-1",
+        "template--20863348703538__c18aac23-6734-44b2-9bac-a12c89451461-button-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 68,
+        "padding_bottom": 0
+      }
+    },
+    "ce80fbd5-16e8-4f22-b171-7b093ecf87a6": {
+      "type": "lumin-grids",
+      "blocks": {
+        "template--21513975202099__ce80fbd5-16e8-4f22-b171-7b093ecf87a6-text-1": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Love it so much -  </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Sofia R.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "f44cb807-4839-42d1-b7ef-213b67d51316": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Perfect! - </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Marta K.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "7d27a2d2-446b-41e3-8e1b-cc0e052b52d9": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Exceeded my expectations! -  </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Sara J.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        },
+        "074430d7-324d-41c4-9f12-75e94373ea0f": {
+          "type": "text",
+          "settings": {
+            "large_up_hide": false,
+            "grid_width_desktop": "25",
+            "medium_hide": false,
+            "grid_width_tablet": "25",
+            "small_hide": false,
+            "show_border": false,
+            "border_color": "#eeeeee",
+            "padding_size": 24,
+            "padding_size_mobile": 20,
+            "padding_left_mobile": 20,
+            "text_border": 0,
+            "bg_color": "#ffffff",
+            "icon_size": 50,
+            "icon_corner": 100,
+            "head": "★★★★★",
+            "use_body_font": false,
+            "head_color": "#ff7e8d",
+            "head_size_d": 18,
+            "head_size_m": 18,
+            "margin_bottom": 15,
+            "subtitle": "<p><strong>Highly recommended </strong>- <strong> </strong>\"Here you could write the review and opinion from the person above.\"<em><strong>-Wendy W.</strong></em></p>",
+            "text_color": "#1f1d24",
+            "text_size_d": 16,
+            "text_size_m": 14,
+            "button-text": "",
+            "show_secondary": false,
+            "button_link": "",
+            "image_content_position": "middle-center",
+            "desktop_content_alignment": "center",
+            "grid-url": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--21513975202099__ce80fbd5-16e8-4f22-b171-7b093ecf87a6-text-1",
+        "f44cb807-4839-42d1-b7ef-213b67d51316",
+        "7d27a2d2-446b-41e3-8e1b-cc0e052b52d9",
+        "074430d7-324d-41c4-9f12-75e94373ea0f"
+      ],
+      "disabled": true,
+      "settings": {
+        "video_border": 6,
+        "zoom_hover": true,
+        "loading_color": "#f2f2f2",
+        "grid_gap": 8,
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "margin_top": 0,
+        "margin_bottom": 36
+      }
+    },
+    "6b53f861-3aae-4cc4-a699-aca63db5c942": {
+      "type": "timer",
+      "settings": {
+        "color_scheme": "accent-2",
+        "layout": "grid",
+        "show_border": false,
+        "video_border": 6,
+        "first_text": "Shop our best deals for",
+        "third_text": "Offers ends in",
+        "small_text": 16,
+        "small_text_mb": 16,
+        "second_text": "BLACK FRIDAY",
+        "big_text": 28,
+        "big_text_mb": 16,
+        "url": "#",
+        "timer": "10/31/2024 23:20",
+        "timer_days": "D",
+        "timer_text": 16,
+        "timer_text_mb": 16,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "margin_top": 32,
+        "margin_bottom": 32
+      }
+    },
+    "featured_product_pNbQEH": {
+      "type": "featured-product",
+      "blocks": {
+        "text_kccpke": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_cePDgT": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_XAkNN7": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size_2": 1,
+            "badge_size": 14,
+            "sale_price_color": "#131313",
+            "badge_price": "#000000",
+            "badge_bg": "#fff1e8",
+            "badge_border": "#f2f2f2",
+            "price_bold": false,
+            "price_bold_2": false,
+            "badge_hide": false,
+            "taxes_hide": false,
+            "shipping_hide": false,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker_BtXMtY": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatchType": "color",
+            "optionName": "Color",
+            "swatchStyle": "round",
+            "swatchSize": 30,
+            "swatchHeight": 30
+          }
+        },
+        "quantity_selector_rwNnNX": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_Mxy8CL": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_WJ6CQi": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_kccpke",
+        "title_cePDgT",
+        "price_XAkNN7",
+        "variant_picker_BtXMtY",
+        "quantity_selector_rwNnNX",
+        "buy_buttons_Mxy8CL",
+        "share_WJ6CQi"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "dr-melaxin-collagen-boost-set",
+        "color_scheme": "background-1",
+        "secondary_background": false,
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "media_position": "left",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "paa_home": {
+      "type": "collapsible-content",
+      "blocks": {
+        "paa_q1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is Dr. Melaxin Collagen Boost Set?",
+            "icon": "none",
+            "row_content": "<p>Dr. Melaxin Collagen Boost Set is Korean collagen skincare with peptides and hyaluronic acid to help skin look firmer and plumper. Shop it at Selvori with tracked shipping and a 30-day money-back guarantee.</p>",
+            "page": ""
+          }
+        },
+        "paa_q2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does collagen cream actually work?",
+            "icon": "none",
+            "row_content": "<p>Topical collagen skincare supports the look of bounce and elasticity when paired with peptides and hydration. Our blog explains how to use collagen cream in a K-beauty routine for mature or dehydrated skin.</p>",
+            "page": ""
+          }
+        },
+        "paa_q3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long does Selvori shipping take?",
+            "icon": "none",
+            "row_content": "<p>Orders usually process within 24–72 hours and arrive in about 6–15 days with tracking. Contact support@shopselvori.com if you need a shipping update.</p>",
+            "page": ""
+          }
+        },
+        "paa_q4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is Westmore Beauty body coverage?",
+            "icon": "none",
+            "row_content": "<p>Westmore Beauty body coverage helps skin look more even from face to body. Pair it with Dr. Melaxin collagen cream when you want firm, plump-looking skin and smoother-looking coverage.</p>",
+            "page": ""
+          }
+        },
+        "paa_q5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is there a money-back guarantee?",
+            "icon": "none",
+            "row_content": "<p>Yes. Eligible Selvori orders include a 30-day money-back guarantee so you can try collagen skincare at home with less risk.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "paa_q1",
+        "paa_q2",
+        "paa_q3",
+        "paa_q4",
+        "paa_q5"
+      ],
+      "settings": {
+        "caption": "People also ask",
+        "heading": "Collagen skincare questions",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "section",
+        "color_scheme": "background-1",
+        "container_color_scheme": "background-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 28,
+        "padding_bottom": 12
+      }
+    },
+    "seo_content_home": {
+      "type": "seo-content",
+      "settings": {
+        "use_h1": true,
+        "heading": "Dr. Melaxin Collagen Boost Set for Firm, Plump Skin",
+        "heading_size": "h1",
+        "subheading": "Korean collagen skincare by Selvori",
+        "text": "<p>Selvori is home to <strong>Dr. Melaxin Collagen Boost Set</strong> — Korean collagen cream, peptides, and hyaluronic acid that help skin look firmer and plumper. Explore Westmore body coverage, anti-aging routines, skin elasticity tips, and ingredient guides on our blog. We publish new collagen and K-beauty articles regularly.</p>",
+        "button_label": "Read the blog",
+        "button_link": "shopify://blogs/news",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "8501c1ae-8c44-4ae6-9462-f5b4f385fe40",
+    "seo_content_home",
+    "paa_home",
+    "rich_text_qQUy8k",
+    "image_banner_VftXBe",
+    "image_banner_rLf9qw",
+    "image_banner_TiXkHf",
+    "image_banner_EPGKtP",
+    "1782055132d55ff9c0",
+    "962d8799-4c96-4dff-a9b1-1d205810a85c",
+    "c18aac23-6734-44b2-9bac-a12c89451461",
+    "ce80fbd5-16e8-4f22-b171-7b093ecf87a6",
+    "6b53f861-3aae-4cc4-a699-aca63db5c942",
+    "featured_product_pNbQEH"
+  ]
+}

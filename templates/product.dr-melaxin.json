@@ -1,0 +1,755 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "breadcrumbs_mhcn3t": {
+          "type": "breadcrumbs",
+          "settings": {
+            "title_home": "Home",
+            "padding_top": 0,
+            "padding_top_mb": 0,
+            "padding_bottom": 0,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "testimonial_images_dwVMnc": {
+          "type": "testimonial-images",
+          "disabled": true,
+          "settings": {
+            "image_size": 0.8,
+            "image_space": -18,
+            "hide_img_2": false,
+            "hide_img_3": false,
+            "hide_img_4": false,
+            "hide_img_5": false,
+            "text_block": "<p>★★★★★ Excellent 4.8</p>",
+            "text_size": 13,
+            "text_style": "body"
+          }
+        },
+        "2fead2d5-7a3f-49d9-bacf-1d813be9861e": {
+          "type": "review",
+          "settings": {
+            "lrw_text": "<strong>4.8 - 1356 Reviews</strong>",
+            "text_size": 14,
+            "star_style": "star",
+            "star_size": 0.7,
+            "star_rating": 4.5,
+            "lrw_star_color": "#000000",
+            "lrw_star_color_disable": "#eeeeee",
+            "lrw_color": "#aa336a",
+            "margin_top": 15,
+            "margin_bottom": 10
+          }
+        },
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "8f8d8903-27e7-4cac-99c4-ec1b60b7f309": {
+          "type": "fomo",
+          "settings": {
+            "fomo_text_before": "<strong>(x) people are looking at this!</strong>",
+            "text_style": "uppercase",
+            "text_size": 10,
+            "color_scheme": "background-1",
+            "fomo_border_activate": false,
+            "fomo_border": 0,
+            "fomo_border_color": "#aa336a",
+            "pill_color": "#aa336a",
+            "fomo_min": 8,
+            "fomo_max": 16,
+            "fomo_speed": 3,
+            "padding_top": 0,
+            "padding_bottom": 0,
+            "margin_top": 16,
+            "margin_bottom": 0
+          }
+        },
+        "promo_iRay6a": {
+          "type": "promo",
+          "settings": {
+            "icon": "return",
+            "icon_width": 20,
+            "content": "<p>100% Satisfaction Guaranteed</p>",
+            "font_size": 90
+          }
+        },
+        "promo_H7CMnc": {
+          "type": "promo",
+          "settings": {
+            "icon": "chat_bubble",
+            "icon_width": 20,
+            "content": "<p>24/7 Customer Support</p>",
+            "font_size": 90
+          }
+        },
+        "promo_MiFPrA": {
+          "type": "promo",
+          "settings": {
+            "icon": "lock",
+            "icon_width": 20,
+            "content": "<p>Trusted by Thousands</p>",
+            "font_size": 90
+          }
+        },
+        "promo_EhjWkh": {
+          "type": "promo",
+          "settings": {
+            "icon": "plant",
+            "icon_width": 20,
+            "content": "<p>Eco-Friendly Packaging</p>",
+            "font_size": 90
+          }
+        },
+        "auto_tabs_epeaKh": {
+          "type": "auto_tabs",
+          "disabled": true,
+          "settings": {
+            "tabs_color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+            "compact": false,
+            "auto_tab_heading": 13,
+            "padding_top": 16,
+            "padding_bottom": 16
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 20,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#d10000",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#d50000",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": false,
+            "shipping_hide": false,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "color",
+            "optionName": "Color",
+            "swatchStyle": "round",
+            "swatchSize": 30,
+            "swatchHeight": 30,
+            "size_trigger": "Size",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "enable_quantity_discounts": false,
+            "headline": "BUNDLE & SAVE",
+            "txt_size_head_qb": 18,
+            "sub_headline": "This offer is for limited time only",
+            "txt_size_subhead_qb": 12,
+            "background_top_qb": "#ffffff",
+            "background_top_text_qb": "#212121",
+            "background_qb": "#ffffff",
+            "border_qb": "#000000",
+            "check_bg_qb": "#e9ecef",
+            "check_border_qb": "#000000",
+            "check_dot": "#000000",
+            "hover_bg_qb": "#ffffff",
+            "hover_border_qb": "#000000",
+            "badge_qb": "#000000",
+            "badge_qb_text": "#ffffff",
+            "compare_price": "#000000",
+            "qb_border_wd": 2,
+            "qb_border": 4,
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "preselected": "option_1",
+            "display_badge": "none",
+            "badge_text": "Most Popular",
+            "option_1_quantity": 1,
+            "option_1_label": "",
+            "option_1_benefit": "",
+            "option_1_caption": "You save [amount]",
+            "option_1_discount_type": "none",
+            "option_1_percentage_off": 0,
+            "option_1_fixed_amount_off": "0",
+            "option_2_quantity": 2,
+            "option_2_label": "",
+            "option_2_benefit": "",
+            "option_2_caption": "Only [item_price] per Item",
+            "option_2_discount_type": "none",
+            "option_2_percentage_off": 0,
+            "option_2_fixed_amount_off": "0",
+            "option_3_quantity": 3,
+            "option_3_label": "",
+            "option_3_benefit": "",
+            "option_3_caption": "You save [amount]",
+            "option_3_discount_type": "none",
+            "option_3_percentage_off": 0,
+            "option_3_fixed_amount_off": "0",
+            "option_4_quantity": 4,
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_caption": "You save [amount]",
+            "option_4_discount_type": "none",
+            "option_4_percentage_off": 0,
+            "option_4_fixed_amount_off": "0"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#1f1d24",
+            "lm_main_button_gr": "",
+            "lm_main_text": "#ffffff",
+            "lm_button_animation": "soft",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "payment_W876Dz": {
+          "type": "payment",
+          "settings": {
+            "original": "custom",
+            "payment_icon": "visa,master,paypal,apple_pay,shopify-pay,google-pay",
+            "payment_content_alignment": "center"
+          }
+        },
+        "image_JrdPyp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_7_0fc281b7-0521-49dd-8681-050fa5037274.png",
+            "image_size": 100,
+            "image_border": 0,
+            "img_position": "left",
+            "padding_top": 36,
+            "padding_bottom": 36
+          }
+        },
+        "custom_liquid_7bD4Nc": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div id=\"transformation-carousel-{{ section.id }}\" class=\"tf-video-carousel\">\n\n  <h2 class=\"tf-video-carousel__title\">\n    Loved By Thousands ❤️ See Why?\n  </h2>\n\n  <div class=\"tf-video-carousel__container\">\n\n    <button\n      type=\"button\"\n      class=\"tf-video-carousel__arrow tf-video-carousel__arrow--prev\"\n      aria-label=\"Previous video\"\n    >\n      &#10094;\n    </button>\n\n    <div class=\"tf-video-carousel__track\">\n\n      <!-- Video 1 -->\n      <div class=\"tf-video-carousel__slide\">\n        <video\n          src=\"https://cdn.shopify.com/videos/c/o/v/66f5d9d69dc84333b3e3db9d0b1dd760.mp4\"\n          controls\n          playsinline\n          preload=\"metadata\">\n        </video>\n      </div>\n\n      <!-- Video 2 -->\n      <div class=\"tf-video-carousel__slide\">\n        <video\n          src=\"https://cdn.shopify.com/videos/c/o/v/7fa13b163c054e3399b3e0aedf6d73d1.mp4\"\n          controls\n          playsinline\n          preload=\"metadata\">\n        </video>\n      </div>\n\n      <!-- Video 3 -->\n      <div class=\"tf-video-carousel__slide\">\n        <video\n          src=\"https://cdn.shopify.com/videos/c/o/v/73e95a90a65d4289bc00bca465f143bf.mp4\"\n          controls\n          playsinline\n          preload=\"metadata\">\n        </video>\n      </div>\n\n      <!-- Video 4 -->\n      <div class=\"tf-video-carousel__slide\">\n        <video\n          src=\"https://cdn.shopify.com/videos/c/o/v/805ccbde2e7f40eeb064784e7e71cd99.mp4\"\n          controls\n          playsinline\n          preload=\"metadata\">\n        </video>\n      </div>\n\n      <!-- Video 5 -->\n      <div class=\"tf-video-carousel__slide\">\n        <video\n          src=\"https://cdn.shopify.com/videos/c/o/v/08c577487dbd4446bf75736b1136cd76.mp4\"\n          controls\n          playsinline\n          preload=\"metadata\">\n        </video>\n      </div>\n\n    </div>\n\n    <button\n      type=\"button\"\n      class=\"tf-video-carousel__arrow tf-video-carousel__arrow--next\"\n      aria-label=\"Next video\"\n    >\n      &#10095;\n    </button>\n\n  </div>\n\n</div>\n\n<style>\n\n#transformation-carousel-{{ section.id }} {\n  width: 100%;\n  max-width: 100%;\n  margin: 25px 0 10px;\n  padding: 0;\n  box-sizing: border-box;\n}\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__title {\n  margin: 0 0 15px;\n  padding: 0;\n\n  font-size: 20px;\n  line-height: 1.3;\n  font-weight: 700;\n\n  text-align: left;\n}\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__container {\n  position: relative;\n  width: 100%;\n  overflow: hidden;\n}\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__track {\n  display: flex;\n  flex-direction: row;\n  flex-wrap: nowrap;\n\n  width: 100%;\n\n  gap: 10px;\n\n  overflow-x: auto;\n  overflow-y: hidden;\n\n  scroll-behavior: smooth;\n  scroll-snap-type: x mandatory;\n\n  -webkit-overflow-scrolling: touch;\n\n  scrollbar-width: none;\n\n  padding: 0;\n  margin: 0;\n}\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__track::-webkit-scrollbar {\n  display: none;\n}\n\n/* DESKTOP - 2 videos visible */\n#transformation-carousel-{{ section.id }} .tf-video-carousel__slide {\n  flex: 0 0 calc(50% - 5px);\n  min-width: calc(50% - 5px);\n\n  scroll-snap-align: start;\n\n  box-sizing: border-box;\n}\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__slide video {\n  display: block;\n\n  width: 100%;\n  height: auto;\n\n  aspect-ratio: 9 / 16;\n\n  object-fit: cover;\n\n  margin: 0;\n  padding: 0;\n\n  border: none;\n  border-radius: 10px;\n\n  background: #000;\n}\n\n/* ARROWS */\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__arrow {\n  position: absolute;\n\n  top: 50%;\n  transform: translateY(-50%);\n\n  z-index: 20;\n\n  width: 36px;\n  height: 36px;\n\n  padding: 0;\n  margin: 0;\n\n  display: flex;\n  align-items: center;\n  justify-content: center;\n\n  border: none;\n  border-radius: 50%;\n\n  background: rgba(255,255,255,0.95);\n  color: #000;\n\n  font-size: 19px;\n  line-height: 1;\n\n  cursor: pointer;\n\n  box-shadow: 0 2px 8px rgba(0,0,0,0.18);\n}\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__arrow--prev {\n  left: 7px;\n}\n\n#transformation-carousel-{{ section.id }} .tf-video-carousel__arrow--next {\n  right: 7px;\n}\n\n/* MOBILE */\n\n@media screen and (max-width: 749px) {\n\n  #transformation-carousel-{{ section.id }} {\n    margin-top: 20px;\n  }\n\n  #transformation-carousel-{{ section.id }} .tf-video-carousel__title {\n    font-size: 18px;\n    margin-bottom: 12px;\n  }\n\n  #transformation-carousel-{{ section.id }} .tf-video-carousel__track {\n    gap: 8px;\n\n    /*\n      1 full video + part of the next one.\n      This makes it obvious that the section can be swiped.\n    */\n    padding-right: 30px;\n  }\n\n  #transformation-carousel-{{ section.id }} .tf-video-carousel__slide {\n    flex: 0 0 78%;\n    min-width: 78%;\n  }\n\n  #transformation-carousel-{{ section.id }} .tf-video-carousel__slide video {\n    border-radius: 8px;\n  }\n\n  #transformation-carousel-{{ section.id }} .tf-video-carousel__arrow {\n    width: 32px;\n    height: 32px;\n\n    font-size: 16px;\n  }\n\n}\n\n</style>\n\n<script>\n(function() {\n\n  function initTransformationCarousel() {\n\n    const carousel = document.getElementById(\n      'transformation-carousel-{{ section.id }}'\n    );\n\n    if (!carousel) return;\n\n    if (carousel.dataset.carouselInitialized === 'true') return;\n\n    carousel.dataset.carouselInitialized = 'true';\n\n    const track = carousel.querySelector(\n      '.tf-video-carousel__track'\n    );\n\n    const prevButton = carousel.querySelector(\n      '.tf-video-carousel__arrow--prev'\n    );\n\n    const nextButton = carousel.querySelector(\n      '.tf-video-carousel__arrow--next'\n    );\n\n    if (!track || !prevButton || !nextButton) return;\n\n\n    function getScrollDistance() {\n\n      const slide = track.querySelector(\n        '.tf-video-carousel__slide'\n      );\n\n      if (!slide) return 0;\n\n      const trackStyle = window.getComputedStyle(track);\n\n      const gap =\n        parseFloat(trackStyle.columnGap) ||\n        parseFloat(trackStyle.gap) ||\n        0;\n\n      return slide.getBoundingClientRect().width + gap;\n    }\n\n\n    nextButton.addEventListener('click', function() {\n\n      track.scrollBy({\n        left: getScrollDistance(),\n        behavior: 'smooth'\n      });\n\n    });\n\n\n    prevButton.addEventListener('click', function() {\n\n      track.scrollBy({\n        left: -getScrollDistance(),\n        behavior: 'smooth'\n      });\n\n    });\n\n  }\n\n\n  if (document.readyState === 'loading') {\n\n    document.addEventListener(\n      'DOMContentLoaded',\n      initTransformationCarousel\n    );\n\n  } else {\n\n    initTransformationCarousel();\n\n  }\n\n\n  /*\n    Reinitialize when Shopify Theme Editor reloads\n    the section.\n  */\n\n  document.addEventListener(\n    'shopify:section:load',\n    initTransformationCarousel\n  );\n\n})();\n</script>"
+          }
+        },
+        "description_7rxnqF": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        },
+        "promo_slide_8CpDYK": {
+          "type": "promo-slide",
+          "disabled": true,
+          "settings": {
+            "block_heading": "Nourished and youthful!",
+            "text_1": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store. ★★★★★</p>",
+            "show_slide_2": true,
+            "block_heading_2": "Smooth and refreshed.",
+            "text_2": "<p>This product has transformed my skin! It’s never felt so smooth and refreshed.</p>",
+            "show_slide_3": true,
+            "block_heading_3": "Game-changer",
+            "text_3": "<p>A game-changer for my skincare routine. My complexion is brighter and clearer.</p>",
+            "color_scheme": "accent-2",
+            "slide_padding": 20,
+            "show_border": true,
+            "border_color": "#e4e4e4",
+            "slide_wrapper_radius": 6,
+            "slide_img_size": 60,
+            "slide_img_radius": 100,
+            "head_size": 12,
+            "text_size": 12,
+            "padding_top": 0,
+            "padding_bottom": 0
+          }
+        },
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "background-1",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING WORLDWIDE</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>30 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>24/7 Customer Support</strong>"
+          }
+        },
+        "collapsible_tab_PgFrFG": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Description",
+            "icon": "star",
+            "content": "<h2>Restore. Firm. Radiate.</h2><p>The <strong>Dr.Melaxin Collagen Boost Set</strong> is a luxurious, science-backed skincare ritual formulated to visibly firm skin, minimize the appearance of pores, and restore youthful volume — all in one elegant balm.</p><h3>Key Benefits</h3><ul><li><strong>Minimizes Pores</strong> — Refines skin texture for a smooth, porcelain-like finish that holds up all day.</li><li><strong>Boosts Volume & Firms</strong> — Calcium Collagen actively supports skin's structural integrity, restoring plumpness and elasticity where it matters most.</li><li><strong>Improves Overall Skin Health</strong> — Nourishes deeply to strengthen the skin barrier, leaving your complexion balanced, resilient, and luminous.</li><li><strong>Hydrates & Protects</strong> — A rich, non-greasy balm texture locks in moisture while shielding skin from environmental stressors.</li></ul><h3>Key Ingredient</h3><ul><li><strong>Calcium Collagen</strong> — A bioavailable collagen complex that penetrates the skin's surface to stimulate natural collagen synthesis, improving firmness and reducing the look of fine lines over time.</li></ul><h3>How to Use</h3><ol><li>Cleanse and tone your skin as usual.</li><li>Take a small amount of the Collagen Boost Balm and warm between fingertips.</li><li>Gently press and massage onto face and neck using upward, lifting motions.</li><li>Use morning and/or evening for best results. Follow with SPF in the morning.</li></ol><h3>Who It's For</h3><p>Ideal for anyone experiencing loss of firmness, enlarged pores, or dull, dehydrated skin. Suitable for all skin types, including sensitive skin. Formulated without harsh chemicals — clean, conscious, and effective.</p><p><em>Elevate your routine. Invest in skin that speaks for itself.</em></p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_WqdnFY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "truck",
+            "content": "<p>We process orders within 24-72 hours and deliver them within 6-15 days depending on your location, with tracked shipment included for your convenience.</p><p>We also offer a 30-day refund/exchange policy for all orders, ensuring a hassle-free shopping experience. For any queries or assistance, our customer support team is always ready to help.</p>",
+            "page": ""
+          }
+        },
+        "d3e392fa-572e-4895-a7d3-dd12277627ff": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "return",
+            "content": "<p>Your satisfaction is our priority. Return within 30 days with a money back guarantee.</p>",
+            "page": ""
+          }
+        },
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "chat_bubble",
+            "content": "<p>Need help? Our friendly team is just an email away.</p><p><a href=\"mailto:support@shopselvori.com\" target=\"_blank\" title=\"mailto:support@shopselvori.com\">support@shopselvori.com</a></p>",
+            "page": ""
+          }
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "breadcrumbs_mhcn3t",
+        "testimonial_images_dwVMnc",
+        "2fead2d5-7a3f-49d9-bacf-1d813be9861e",
+        "title_JizAxD",
+        "8f8d8903-27e7-4cac-99c4-ec1b60b7f309",
+        "promo_iRay6a",
+        "promo_H7CMnc",
+        "promo_MiFPrA",
+        "promo_EhjWkh",
+        "auto_tabs_epeaKh",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "payment_W876Dz",
+        "image_JrdPyp",
+        "custom_liquid_7bD4Nc",
+        "description_7rxnqF",
+        "promo_slide_8CpDYK",
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3",
+        "collapsible_tab_PgFrFG",
+        "collapsible_tab_WqdnFY",
+        "d3e392fa-572e-4895-a7d3-dd12277627ff",
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998",
+        "share"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": false,
+        "color_scheme": "",
+        "show_container": true,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#ffe7ec",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": true,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#ffe7ec",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "ebd38537-357b-4b9d-94d3-8480c1f8694b": {
+      "type": "random-number",
+      "settings": {
+        "layout": "full_bleed",
+        "color_scheme": "background-2",
+        "pill_color": "#aa336a",
+        "fomo_border": 6,
+        "fomo_border_color": "#ffe7ec",
+        "fomo_min": 8,
+        "fomo_max": 16,
+        "fomo_speed": 3,
+        "fomo_text_before": "<strong>[Limited stock]  </strong>",
+        "number_bold": true,
+        "fomo_text_after": "people are checking out right now",
+        "text_alignment": "center",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "image_banner_pYFgA6": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM.jpg",
+        "mobile_image_asset": "banner-03-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_3FMcyM": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM_3.jpg",
+        "mobile_image_asset": "banner-01-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_with_text_tBFgxi": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Xff9pG": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Foundation of Firm, Youthful Skin",
+            "heading_size": "h1"
+          }
+        },
+        "text_jk8Xxj": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Powered by Calcium and Collagen to rebuild strength, improve elasticity, and visibly smooth your skin from within.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Xff9pG",
+        "text_jk8Xxj"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/cb62f94479734b96972f414d36cc22d0.jpg",
+        "mobile_image_asset": "",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_4iCqQ7": {
+      "type": "image-banner",
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/banner_desk.png",
+        "image_mobile": "shopify://shop_images/banner_mob.png",
+        "mobile_image_asset": "",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_3HD9a6": {
+      "type": "image-banner",
+      "blocks": {
+        "buttons_wcKBEd": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "buttons_wcKBEd"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.53_AM_1.jpg",
+        "mobile_image_asset": "pdp-banner-01-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_with_text_L6mfex": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_RUtgNr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Deep Absorption.\nVisible Transformation.",
+            "heading_size": "h1"
+          }
+        },
+        "text_ia7jgg": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Powered by advanced microneedling technology, this formula creates micro-channels that help active ingredients penetrate deeper into the skin.<br/><br/>The result? Improved elasticity, refined pores, and smoother, firmer-looking skin from within.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RUtgNr",
+        "text_ia7jgg"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ChatGPT_Image_Jun_4_2026_05_50_24_PM.png",
+        "mobile_image_asset": "pdp-infographic-mobile.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "center",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "background-1",
+        "color_scheme": "background-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 8,
+        "padding_bottom": 4
+      }
+    },
+    "image_banner_yeCB4t": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.53_AM.jpg",
+        "mobile_image_asset": "pdp-banner-02-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "custom_liquid_PMz6Y3": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<section class=\"comparison-section\">\n\n  <div class=\"comparison-wrapper\">\n\n    <div class=\"comparison-content\">\n      <h2>Why This Set Outperforms Ordinary Skincare</h2>\n\n      <p>\n        Not all skincare works the same. While basic products stay on the surface,\n        this advanced Collium + Collagen system works deep within the skin to\n        restore firmness, elasticity, and volume from the inside out.\n      </p>\n    </div>\n\n    <div class=\"comparison-table-wrapper\">\n\n      <table class=\"comparison-table\">\n\n        <thead>\n          <tr>\n            <th></th>\n            <th>Dr.Melaxin Official</th>\n            <th>Others</th>\n          </tr>\n        </thead>\n\n        <tbody>\n\n          <tr>\n            <td>Deep absorption technology</td>\n            <td class=\"check\">✓</td>\n            <td class=\"cross\">✕</td>\n          </tr>\n\n          <tr>\n            <td>Targets wrinkles &amp; fine lines</td>\n            <td class=\"check\">✓</td>\n            <td class=\"cross\">✕</td>\n          </tr>\n\n          <tr>\n            <td>Boosts elasticity &amp; skin density</td>\n            <td class=\"check\">✓</td>\n            <td class=\"cross\">✕</td>\n          </tr>\n\n          <tr>\n            <td>Refines pores &amp; smooths texture</td>\n            <td class=\"check\">✓</td>\n            <td class=\"cross\">✕</td>\n          </tr>\n\n          <tr>\n            <td>\n              Works on multiple areas (eyes, forehead,\n              smile lines, neck)\n            </td>\n            <td class=\"check\">✓</td>\n            <td class=\"cross\">✕</td>\n          </tr>\n\n          <tr>\n            <td>\n              Dual system (Balm + Patch) for maximum effect\n            </td>\n            <td class=\"check\">✓</td>\n            <td class=\"cross\">✕</td>\n          </tr>\n\n          <tr>\n            <td>Visible firming &amp; lifting effect</td>\n            <td class=\"check\">✓</td>\n            <td class=\"cross\">✕</td>\n          </tr>\n\n        </tbody>\n\n      </table>\n\n    </div>\n\n  </div>\n\n</section>\n\n<style>\n\n.comparison-section{\n    padding:80px 20px;\n    background:#f7f7f7;\n}\n\n.comparison-wrapper{\n    max-width:1300px;\n    margin:auto;\n    display:grid;\n    grid-template-columns:1fr 1.1fr;\n    gap:70px;\n    align-items:center;\n}\n\n.comparison-content h2{\n    font-size:52px;\n    line-height:1.1;\n    font-weight:700;\n    color:#222;\n    margin-bottom:25px;\n}\n\n.comparison-content p{\n    font-size:18px;\n    line-height:1.8;\n    color:#666;\n    max-width:520px;\n}\n\n.comparison-table{\n    width:100%;\n    border-collapse:collapse;\n    background:#fff;\n}\n\n.comparison-table th,\n.comparison-table td{\n    border:1px solid #e4e4e4;\n    padding:22px 20px;\n}\n\n.comparison-table th{\n    font-size:18px;\n    font-weight:700;\n    text-align:center;\n    background:#fff;\n}\n\n.comparison-table th:first-child{\n    width:65%;\n}\n\n.comparison-table td:first-child{\n    width:65%;\n    text-align:left;\n    color:#222;\n    font-size:17px;\n    line-height:1.5;\n}\n\n.comparison-table td:nth-child(2),\n.comparison-table td:nth-child(3){\n    width:17.5%;\n    text-align:center;\n    vertical-align:middle;\n}\n\n.check{\n    color:#78B83F;\n    font-size:34px;\n    font-weight:700;\n}\n\n.cross{\n    color:#111;\n    font-size:34px;\n    font-weight:300;\n}\n\n@media(max-width:991px){\n\n.comparison-wrapper{\n    grid-template-columns:1fr;\n    gap:40px;\n}\n\n.comparison-content{\n    text-align:center;\n}\n\n.comparison-content p{\n    margin:auto;\n}\n\n.comparison-content h2{\n    font-size:36px;\n}\n\n.comparison-table th,\n.comparison-table td{\n    padding:15px 10px;\n}\n\n.comparison-table td:first-child{\n    font-size:14px;\n}\n\n.check,\n.cross{\n    font-size:26px;\n}\n\n}\n\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_bgrHH7": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.53_AM_2.jpg",
+        "mobile_image_asset": "pdp-banner-03-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_fTAKNF": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.52_AM_2_864eb187-a9cd-4bed-95aa-73e4f4f6d4e3.jpg",
+        "mobile_image_asset": "pdp-banner-04-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_banner_eULkUp": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/WhatsApp_Image_2026-06-22_at_12.07.28_AM_1.jpg",
+        "mobile_image_asset": "banner-04-mobile.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "disabled": true,
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "left",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": true,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "seo_content_pdp": {
+      "type": "seo-content",
+      "settings": {
+        "use_h1": false,
+        "heading": "Dr. Melaxin collagen cream for firm, plump, youthful skin",
+        "heading_size": "h2",
+        "subheading": "Korean collagen, peptides, and hyaluronic acid by Selvori",
+        "text": "<p>Dr. Melaxin Collagen Boost Set is Selvori’s Korean collagen skincare for elasticity, plump skin, and an anti-aging routine you can keep. Learn application tips, ingredient explainers, and people-also-ask answers on our blog — we publish new collagen and K-beauty articles regularly.</p>",
+        "button_label": "Read the blog",
+        "button_link": "shopify://blogs/news",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "seo_content_pdp",
+    "ebd38537-357b-4b9d-94d3-8480c1f8694b",
+    "image_banner_pYFgA6",
+    "image_banner_3FMcyM",
+    "image_with_text_tBFgxi",
+    "image_banner_4iCqQ7",
+    "image_banner_3HD9a6",
+    "image_with_text_L6mfex",
+    "image_banner_yeCB4t",
+    "custom_liquid_PMz6Y3",
+    "image_banner_bgrHH7",
+    "image_banner_fTAKNF",
+    "image_banner_eULkUp",
+    "related-products"
+  ]
+}

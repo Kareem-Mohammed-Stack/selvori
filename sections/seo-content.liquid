@@ -1,0 +1,199 @@
+{%- liquid
+  assign heading_tag = 'h2'
+  if section.settings.use_h1 and request.page_type == 'index'
+    assign heading_tag = 'h1'
+  endif
+
+  assign heading = section.settings.heading | strip
+  if heading == blank
+    if request.page_type == 'index'
+      assign heading = 'Dr. Melaxin Collagen Boost Set for Firm, Plump Skin'
+    elsif request.page_type == 'product'
+      assign heading = product.title | append: ' benefits for firm, plump skin'
+    elsif request.page_type == 'collection'
+      assign heading = collection.title | append: ' | Selvori collagen skincare'
+    elsif request.page_type == 'article'
+      assign heading = article.title
+    endif
+  endif
+
+  assign subheading = section.settings.subheading | strip
+  if subheading == blank
+    if request.page_type == 'index'
+      assign subheading = 'Korean collagen skincare by Selvori'
+    elsif request.page_type == 'product'
+      assign product_type = product.type | default: 'skincare'
+      if product_type == blank
+        assign product_type = 'skincare'
+      endif
+      assign subheading = product.vendor | append: ' ' | append: product_type | append: ' crafted for visible skin results and everyday confidence'
+    endif
+  endif
+
+  assign body = section.settings.text
+  if body == blank
+    if request.page_type == 'index'
+      assign body = '<p>Selvori is home to <strong>Dr. Melaxin Collagen Boost Set</strong> — Korean collagen cream, peptides, and hyaluronic acid that help skin look firmer and plumper. Explore Westmore body coverage, anti-aging routines, skin elasticity tips, and ingredient guides on our blog. We publish new collagen and K-beauty articles regularly so you can shop with confidence.</p>'
+    elsif request.page_type == 'product'
+      assign body = '<p>' | append: product.title | append: ' from ' | append: product.vendor | append: ' is formulated for visible results — from skin elasticity and K-beauty routines to everyday confidence. Read our blog for how-to guides, ingredient explainers, and people-also-ask answers. We publish new articles regularly.</p>'
+    endif
+  endif
+
+  assign button_label = section.settings.button_label | default: 'Read the blog'
+  assign button_link = section.settings.button_link
+  if button_link == blank and blogs['news'] != blank
+    assign button_link = blogs['news'].url
+  endif
+-%}
+
+{%- style -%}
+  .seo-content-{{ section.id }} {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .seo-content-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  .seo-content__inner {
+    max-width: 72rem;
+    margin: 0 auto;
+    text-align: {{ section.settings.content_alignment }};
+  }
+  .seo-content__heading {
+    margin: 0 0 0.8rem;
+  }
+  .seo-content__subheading {
+    margin: 0 0 1.2rem;
+    font-weight: 500;
+  }
+  .seo-content__body {
+    margin: 0 auto 1.6rem;
+    max-width: 68rem;
+  }
+  .seo-content__body p {
+    margin: 0 0 1rem;
+  }
+{%- endstyle -%}
+
+{%- if heading != blank or body != blank -%}
+  <div class="seo-content seo-content-{{ section.id }} color-{{ section.settings.color_scheme }} gradient">
+    <div class="page-width seo-content__inner">
+      {%- if heading != blank -%}
+        <{{ heading_tag }} class="seo-content__heading {{ section.settings.heading_size }}">
+          {{ heading | escape }}
+        </{{ heading_tag }}>
+      {%- endif -%}
+      {%- if subheading != blank -%}
+        {%- if heading_tag == 'h1' -%}
+          <h2 class="seo-content__subheading h3">{{ subheading | escape }}</h2>
+        {%- else -%}
+          <h3 class="seo-content__subheading h3">{{ subheading | escape }}</h3>
+        {%- endif -%}
+      {%- endif -%}
+      {%- if body != blank -%}
+        <div class="seo-content__body rte">{{ body }}</div>
+      {%- endif -%}
+      {%- if button_label != blank and button_link != blank -%}
+        <a class="button button--secondary" href="{{ button_link }}">{{ button_label | escape }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "SEO content",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "use_h1",
+      "label": "Use H1 on homepage",
+      "default": false,
+      "info": "Keep one H1 per page. Enable only on the homepage."
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "H2 subheading"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Body"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Read the blog"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "select",
+      "id": "content_alignment",
+      "options": [
+        { "value": "left", "label": "Left" },
+        { "value": "center", "label": "Center" }
+      ],
+      "default": "center",
+      "label": "Alignment"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "SEO content"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,327 @@
+{%- liquid
+  assign option_name = section.settings.option_name | default: 'Color'
+  assign shade_option = blank
+  for option in product.options_with_values
+    if option.name == option_name
+      assign shade_option = option
+    endif
+  endfor
+-%}
+
+{%- if product != blank and shade_option != blank and section.blocks.size > 0 -%}
+  {%- style -%}
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+      padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+    }
+    @media screen and (min-width: 750px) {
+      .section-{{ section.id }}-padding {
+        padding-top: {{ section.settings.padding_top }}px;
+        padding-bottom: {{ section.settings.padding_bottom }}px;
+      }
+    }
+    .shade-guide__header {
+      text-align: center;
+      max-width: 68rem;
+      margin: 0 auto 3.2rem;
+    }
+    .shade-guide__caption {
+      margin: 0 0 1rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      font-size: 1.1rem;
+      color: {{ section.settings.accent_color }};
+      font-weight: 600;
+    }
+    .shade-guide__heading {
+      margin: 0 0 1.2rem;
+    }
+    .shade-guide__text {
+      margin: 0;
+    }
+    .shade-guide__grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 2rem;
+    }
+    .shade-guide__item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      text-decoration: none;
+      color: inherit;
+      border-radius: 1.2rem;
+      padding: 1.6rem 1.2rem 2rem;
+      background: rgb(var(--color-background));
+      border: 1px solid rgba(var(--color-foreground), 0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .shade-guide__item:hover,
+    .shade-guide__item:focus-visible {
+      transform: translateY(-4px);
+      box-shadow: 0 1.4rem 3rem rgba(0, 0, 0, 0.08);
+      border-color: {{ section.settings.accent_color }};
+    }
+    .shade-guide__item--active {
+      border-color: {{ section.settings.accent_color }};
+      box-shadow: 0 0 0 2px {{ section.settings.accent_color }} inset;
+    }
+    .shade-guide__media {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      border-radius: 1rem;
+      margin-bottom: 1.4rem;
+    }
+    .shade-guide__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .shade-guide__dot {
+      width: 3.4rem;
+      height: 3.4rem;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+      margin: -3.1rem 0 1rem;
+      position: relative;
+    }
+    .shade-guide__name {
+      font-weight: 700;
+      font-size: 1.5rem;
+      margin-bottom: 0.4rem;
+    }
+    .shade-guide__desc {
+      font-size: 1.3rem;
+      line-height: 1.5;
+      opacity: 0.75;
+    }
+    .shade-guide__badge {
+      display: inline-block;
+      margin-top: 1rem;
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: {{ section.settings.accent_color }};
+      font-weight: 700;
+    }
+    @media screen and (max-width: 989px) {
+      .shade-guide__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    @media screen and (max-width: 749px) {
+      .shade-guide__grid {
+        display: flex;
+        gap: 1.2rem;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        margin: 0 -1.5rem;
+        padding: 0.4rem 1.5rem 1rem;
+      }
+      .shade-guide__grid::-webkit-scrollbar {
+        display: none;
+      }
+      .shade-guide__item {
+        flex: 0 0 58%;
+        scroll-snap-align: center;
+        padding: 1rem 0.8rem 1.4rem;
+      }
+      .shade-guide__item:hover {
+        transform: none;
+      }
+      .shade-guide__name {
+        font-size: 1.3rem;
+      }
+      .shade-guide__desc {
+        font-size: 1.15rem;
+      }
+    }
+  {%- endstyle -%}
+
+  <div class="shade-guide color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding">
+    <div class="page-width">
+      <div class="shade-guide__header">
+        {%- if section.settings.caption != blank -%}
+          <p class="shade-guide__caption">{{ section.settings.caption | escape }}</p>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h2 class="shade-guide__heading inline-richtext {{ section.settings.heading_size }}">{{ section.settings.heading }}</h2>
+        {%- endif -%}
+        {%- if section.settings.text != blank -%}
+          <div class="shade-guide__text rte">{{ section.settings.text }}</div>
+        {%- endif -%}
+      </div>
+
+      <div class="shade-guide__grid">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign shade_name = block.settings.shade_name | strip
+            assign matched_variant = blank
+            for variant in product.variants
+              for opt in variant.options
+                if opt == shade_name
+                  assign matched_variant = variant
+                  break
+                endif
+              endfor
+              if matched_variant != blank
+                break
+              endif
+            endfor
+          -%}
+          {%- if matched_variant != blank -%}
+            <a
+              class="shade-guide__item{% if matched_variant.id == product.selected_or_first_available_variant.id %} shade-guide__item--active{% endif %}"
+              href="{{ product.url }}?variant={{ matched_variant.id }}"
+              {{ block.shopify_attributes }}
+            >
+              {%- if matched_variant.image != blank -%}
+                <div class="shade-guide__media">
+                  {{
+                    matched_variant.image
+                    | image_url: width: 600
+                    | image_tag: loading: 'lazy', alt: shade_name, widths: '300, 450, 600'
+                  }}
+                </div>
+              {%- endif -%}
+              <span class="shade-guide__dot" style="background: {{ block.settings.shade_color }};"></span>
+              <span class="shade-guide__name">{{ shade_name }}</span>
+              {%- if block.settings.description != blank -%}
+                <span class="shade-guide__desc">{{ block.settings.description | escape }}</span>
+              {%- endif -%}
+              {%- if block.settings.badge != blank -%}
+                <span class="shade-guide__badge">{{ block.settings.badge | escape }}</span>
+              {%- endif -%}
+            </a>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Shade guide",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "text",
+      "id": "caption",
+      "label": "Caption",
+      "default": "Five Radiance Shades"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Find Your Perfect Match"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ],
+      "default": "h1"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "text",
+      "id": "option_name",
+      "label": "Product option name",
+      "default": "Color",
+      "info": "Exact match, including capitalization."
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent color",
+      "default": "#aa336a"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "background-1"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 48
+    }
+  ],
+  "blocks": [
+    {
+      "type": "shade",
+      "name": "Shade",
+      "settings": [
+        {
+          "type": "text",
+          "id": "shade_name",
+          "label": "Variant option value",
+          "info": "Must match the option value exactly, e.g. \"Light Radiance\"."
+        },
+        {
+          "type": "color",
+          "id": "shade_color",
+          "label": "Swatch color",
+          "default": "#e3bb97"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "text",
+          "id": "badge",
+          "label": "Badge"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Shade guide",
+      "blocks": [
+        { "type": "shade" },
+        { "type": "shade" },
+        { "type": "shade" }
+      ]
+    }
+  ]
+}
+{% endschema %}

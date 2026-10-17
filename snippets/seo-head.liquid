@@ -1,0 +1,181 @@
+{%- comment -%}
+  Unique, length-safe title + meta description for every template.
+  Pass part: 'title' or 'description' to output the raw string only.
+{%- endcomment -%}
+{%- liquid
+  assign focus_keyword = ''
+  if request.page_type == 'product'
+    assign focus_keyword = product.metafields.custom.focus_keyword.value | default: product.metafields.seo.focus_keyword.value | default: product.title
+  elsif request.page_type == 'collection'
+    assign focus_keyword = collection.metafields.custom.focus_keyword.value | default: collection.metafields.seo.focus_keyword.value | default: collection.title
+  elsif request.page_type == 'page'
+    assign focus_keyword = page.metafields.custom.focus_keyword.value | default: page.metafields.seo.focus_keyword.value | default: page.title
+  elsif request.page_type == 'article'
+    assign focus_keyword = article.metafields.custom.focus_keyword.value | default: article.metafields.seo.focus_keyword.value | default: article.title
+  elsif request.page_type == 'blog'
+    assign focus_keyword = blog.metafields.custom.focus_keyword.value | default: blog.title | append: ' collagen skincare'
+  elsif request.page_type == 'index'
+    assign focus_keyword = 'Dr. Melaxin Collagen Boost Set'
+  endif
+
+  assign seo_title = page_title | default: ''
+  assign seo_description = page_description | default: ''
+
+  case request.page_type
+    when 'index'
+      if seo_title == blank
+        assign seo_title = 'Selvori | Dr. Melaxin Collagen Boost Set'
+      endif
+      if seo_description == blank
+        assign seo_description = 'Shop Selvori Korean collagen skincare. Dr. Melaxin Collagen Boost Set firms and plumps skin with peptides and K-beauty science. Read our blog for collagen tips.'
+      endif
+    when 'product'
+      if seo_title == blank
+        assign seo_title = product.title | append: ' | Selvori'
+      endif
+      if seo_description == blank
+        assign seo_description = product.description | strip_html | replace: '&nbsp;', ' ' | strip
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign product_type = product.type | default: 'skincare'
+        if product_type == blank
+          assign product_type = 'skincare'
+        endif
+        assign seo_description = product.title | append: ' by ' | append: product.vendor | append: '. Shop ' | append: product_type | append: ' for firmer, plump skin. Fast shipping from Selvori. Read our collagen and K-beauty blog.'
+      endif
+    when 'collection'
+      if seo_title == blank
+        assign seo_title = collection.title | append: ' | Selvori'
+      endif
+      if seo_description == blank
+        assign seo_description = collection.description | strip_html | strip
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = 'Shop ' | append: collection.title | append: ' at Selvori. Korean collagen skincare, Dr. Melaxin, and Westmore body coverage. Discover firm, plump skin routines on our blog.'
+      endif
+    when 'article'
+      if seo_title == blank
+        assign seo_title = article.title | append: ' | Selvori'
+      endif
+      if seo_description == blank
+        assign seo_description = article.excerpt_or_content | strip_html | strip
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = article.title | append: ' — Selvori collagen skincare guide. Learn K-beauty tips for firm, plump skin and shop Dr. Melaxin on shopselvori.com.'
+      endif
+    when 'blog'
+      if seo_title == blank
+        assign seo_title = blog.title | append: ' | Selvori Blog'
+      endif
+      unless seo_title contains 'collagen' or seo_title contains 'Selvori'
+        assign seo_title = seo_title | append: ' | Selvori collagen skincare'
+      endunless
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = 'Selvori ' | append: blog.title | append: ': collagen skincare, K-beauty routines, peptides, and firm plump skin guides. New articles published regularly.'
+      endif
+    when 'page'
+      if seo_title == blank
+        assign seo_title = page.title | append: ' | Selvori'
+      endif
+      if seo_description == blank
+        assign seo_description = page.content | strip_html | strip
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = page.title | append: ' | Selvori Korean collagen skincare. Learn about Dr. Melaxin, Westmore coverage, and our K-beauty blog.'
+      endif
+    when 'list-collections'
+      if seo_title == blank
+        assign seo_title = 'Shop collections | Selvori'
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = 'Browse Selvori collections: Dr. Melaxin collagen boost, Westmore body coverage, and Korean skincare for firm, plump skin.'
+      endif
+    when 'search'
+      if seo_title == blank
+        assign seo_title = 'Search Selvori skincare'
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = 'Search Selvori for Dr. Melaxin collagen, Westmore body coverage, and Korean skincare that firms and plumps skin.'
+      endif
+    when 'cart'
+      if seo_title == blank
+        assign seo_title = 'Your cart | Selvori'
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = 'Review your Selvori cart. Dr. Melaxin collagen boost and Westmore body coverage with fast shipping and easy returns.'
+      endif
+    when '404'
+      if seo_title == blank
+        assign seo_title = 'Page not found | Selvori'
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = 'This Selvori page is missing. Shop Dr. Melaxin collagen skincare or read our blog for firm, plump skin tips.'
+      endif
+    else
+      if seo_title == blank
+        assign seo_title = shop.name
+      endif
+      if seo_description == blank or seo_description.size < 70
+        assign seo_description = shop.description | default: 'Selvori Korean collagen skincare. Shop Dr. Melaxin Collagen Boost Set and Westmore body coverage for firm, plump skin.'
+      endif
+  endcase
+
+  if request.page_type == 'product' or request.page_type == 'collection' or request.page_type == 'article' or request.page_type == 'page'
+    unless seo_title contains shop.name
+      assign titled_with_shop = seo_title | append: ' | ' | append: shop.name
+      if titled_with_shop.size <= 65
+        assign seo_title = titled_with_shop
+      endif
+    endunless
+  endif
+
+  if current_tags != blank
+    assign tag_suffix = ' – ' | append: current_tags | join: ', '
+    if seo_title.size < 50
+      assign seo_title = seo_title | append: tag_suffix
+    endif
+  endif
+
+  if current_page != 1
+    assign page_suffix = ' | Page ' | append: current_page
+    if seo_title.size < 52
+      assign seo_title = seo_title | append: page_suffix
+    endif
+  endif
+
+  if seo_title.size > 65
+    assign words = seo_title | split: ' '
+    assign built_title = ''
+    for word in words
+      assign next_title = built_title | append: word | append: ' '
+      if next_title.size > 65
+        break
+      endif
+      assign built_title = next_title
+    endfor
+    assign seo_title = built_title | strip
+  endif
+
+  if seo_description.size > 155
+    assign words = seo_description | split: ' '
+    assign built_description = ''
+    for word in words
+      assign next_description = built_description | append: word | append: ' '
+      if next_description.size > 155
+        break
+      endif
+      assign built_description = next_description
+    endfor
+    assign seo_description = built_description | strip
+  endif
+-%}
+{%- if part == 'title' -%}
+  {{- seo_title | strip -}}
+{%- elsif part == 'description' -%}
+  {{- seo_description | strip -}}
+{%- elsif part == 'keyword' -%}
+  {{- focus_keyword | strip -}}
+{%- else -%}
+  <title>{{ seo_title }}</title>
+  <meta name="description" content="{{ seo_description | escape }}">
+{%- endif -%}

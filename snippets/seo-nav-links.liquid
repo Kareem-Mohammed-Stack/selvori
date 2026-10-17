@@ -1,0 +1,122 @@
+{%- comment -%}
+  Appends rank-worthy pages to the header if they are missing from the assigned menu.
+  Accepts: item_class
+{%- endcomment -%}
+{%- liquid
+  assign menu_blob = ''
+  if section.settings.menu != blank
+    for link in section.settings.menu.links
+      assign menu_blob = menu_blob | append: link.title | append: '|' | append: link.url | append: '|'
+      for childlink in link.links
+        assign menu_blob = menu_blob | append: childlink.title | append: '|' | append: childlink.url | append: '|'
+        for grandchildlink in childlink.links
+          assign menu_blob = menu_blob | append: grandchildlink.title | append: '|' | append: grandchildlink.url | append: '|'
+        endfor
+      endfor
+    endfor
+  endif
+  assign menu_blob = menu_blob | downcase
+
+  assign shop_url = routes.all_products_collection_url | downcase
+  assign blog_object = blogs['news']
+  if blog_object == blank
+    assign blog_object = blogs['blog']
+  endif
+  assign about_page = pages['about-us']
+  if about_page == blank
+    assign about_page = pages['about']
+  endif
+  if about_page == blank
+    assign about_page = pages['our-story']
+  endif
+  assign faq_page = pages['faq']
+  assign contact_page = pages['contact']
+  assign melaxin = all_products['dr-melaxin-collagen-boost-set']
+  assign westmore = all_products['selvori-westmore-beauty-body-coverage']
+  if westmore == blank
+    assign westmore = all_products['selvorei-westmore-beauty-body-coverage']
+  endif
+-%}
+
+{%- liquid
+  assign show_shop_link = true
+  if menu_blob contains shop_url or menu_blob contains '/collections/all' or menu_blob contains 'shop'
+    assign show_shop_link = false
+  endif
+  if item_class contains 'header__menu-item' and menu_blob contains 'melaxin' and menu_blob contains 'westmore'
+    assign show_shop_link = false
+  endif
+-%}
+{%- if show_shop_link -%}
+  <li>
+    <a href="{{ routes.all_products_collection_url }}" class="{{ item_class }}">
+      <span>Shop</span>
+    </a>
+  </li>
+{%- endif -%}
+
+{%- if melaxin != blank -%}
+  {%- assign melaxin_url = melaxin.url | downcase -%}
+  {%- unless menu_blob contains melaxin_url or menu_blob contains 'melaxin' -%}
+    <li>
+      <a href="{{ melaxin.url }}" class="{{ item_class }}{% if product.handle == melaxin.handle %} header__active-menu-item{% endif %}">
+        <span>Dr. Melaxin</span>
+      </a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if westmore != blank -%}
+  {%- assign westmore_url = westmore.url | downcase -%}
+  {%- unless menu_blob contains westmore_url or menu_blob contains 'westmore' -%}
+    <li>
+      <a href="{{ westmore.url }}" class="{{ item_class }}{% if product.handle == westmore.handle %} header__active-menu-item{% endif %}">
+        <span>Westmore</span>
+      </a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if blog_object != blank and blog_object.handle != blank -%}
+  {%- assign blog_url = blog_object.url | downcase -%}
+  {%- unless menu_blob contains blog_url or menu_blob contains '/blogs/' or menu_blob contains 'blog' or menu_blob contains 'news' -%}
+    <li>
+      <a href="{{ blog_object.url }}" class="{{ item_class }}{% if request.page_type == 'blog' or request.page_type == 'article' %} header__active-menu-item{% endif %}">
+        <span>Blog</span>
+      </a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if about_page != blank and about_page.title != blank -%}
+  {%- assign about_url = about_page.url | downcase -%}
+  {%- unless menu_blob contains about_url or menu_blob contains 'about' -%}
+    <li>
+      <a href="{{ about_page.url }}" class="{{ item_class }}">
+        <span>{{ about_page.title | escape }}</span>
+      </a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if faq_page != blank and faq_page.title != blank -%}
+  {%- assign faq_url = faq_page.url | downcase -%}
+  {%- unless menu_blob contains faq_url or menu_blob contains 'faq' -%}
+    <li>
+      <a href="{{ faq_page.url }}" class="{{ item_class }}">
+        <span>FAQ</span>
+      </a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if contact_page != blank and contact_page.title != blank -%}
+  {%- assign contact_url = contact_page.url | downcase -%}
+  {%- unless menu_blob contains contact_url or menu_blob contains 'contact' -%}
+    <li>
+      <a href="{{ contact_page.url }}" class="{{ item_class }}">
+        <span>Contact</span>
+      </a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}

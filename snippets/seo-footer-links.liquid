@@ -1,0 +1,63 @@
+{%- comment -%}
+  Adds Blog / About / FAQ / Contact to a footer menu when they exist and are missing.
+  Accepts: menu, item_class
+{%- endcomment -%}
+{%- liquid
+  assign menu_blob = ''
+  if menu != blank
+    for link in menu.links
+      assign menu_blob = menu_blob | append: link.title | append: '|' | append: link.url | append: '|'
+    endfor
+  endif
+  assign menu_blob = menu_blob | downcase
+
+  assign blog_object = blogs['news']
+  if blog_object == blank
+    assign blog_object = blogs['blog']
+  endif
+  assign about_page = pages['about-us']
+  if about_page == blank
+    assign about_page = pages['about']
+  endif
+  if about_page == blank
+    assign about_page = pages['our-story']
+  endif
+  assign faq_page = pages['faq']
+  assign contact_page = pages['contact']
+-%}
+
+{%- if blog_object != blank and blog_object.handle != blank -%}
+  {%- assign blog_url = blog_object.url | downcase -%}
+  {%- unless menu_blob contains blog_url or menu_blob contains '/blogs/' or menu_blob contains 'blog' or menu_blob contains 'news' -%}
+    <li>
+      <a href="{{ blog_object.url }}" class="{{ item_class }}">Blog</a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if about_page != blank and about_page.title != blank -%}
+  {%- assign about_url = about_page.url | downcase -%}
+  {%- unless menu_blob contains about_url or menu_blob contains 'about' -%}
+    <li>
+      <a href="{{ about_page.url }}" class="{{ item_class }}">{{ about_page.title | escape }}</a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if faq_page != blank and faq_page.title != blank -%}
+  {%- assign faq_url = faq_page.url | downcase -%}
+  {%- unless menu_blob contains faq_url or menu_blob contains 'faq' -%}
+    <li>
+      <a href="{{ faq_page.url }}" class="{{ item_class }}">FAQ</a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}
+
+{%- if contact_page != blank and contact_page.title != blank -%}
+  {%- assign contact_url = contact_page.url | downcase -%}
+  {%- unless menu_blob contains contact_url or menu_blob contains 'contact' -%}
+    <li>
+      <a href="{{ contact_page.url }}" class="{{ item_class }}">Contact</a>
+    </li>
+  {%- endunless -%}
+{%- endif -%}

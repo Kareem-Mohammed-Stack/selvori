@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumbs_contact": {
+      "type": "breadcrumbs",
+      "settings": {
+        "title_home": "Home",
+        "padding_top": 12,
+        "padding_bottom": 8,
+        "margin_top": 0,
+        "margin_bottom": 0
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "concierge_support": {
+      "type": "rich-text",
+      "blocks": {
+        "caption_kicker": {
+          "type": "caption",
+          "settings": {
+            "caption": "CONCIERGE & SUPPORT",
+            "text_style": "uppercase",
+            "text_size": "medium"
+          }
+        },
+        "heading_title": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get in Touch",
+            "heading_size": "h1"
+          }
+        },
+        "text_content": {
+          "type": "text",
+          "settings": {
+            "text": "<p>If you have any questions, send us a message.</p><p><a href=\"mailto:support@shopselvori.com\">support@shopselvori.com</a></p>"
+          }
+        },
+        "button_action": {
+          "type": "button",
+          "settings": {
+            "button_label": "SEND A MESSAGE",
+            "button_link": "mailto:support@shopselvori.com",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "caption_kicker",
+        "heading_title",
+        "text_content",
+        "button_action"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 72,
+        "padding_bottom": 96
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs_contact",
+    "main",
+    "concierge_support"
+  ]
+}

@@ -1,0 +1,858 @@
+
+{%- style -%}
+  {{ section.settings.sma_heading_font | font_face: font_display: 'swap' }}
+  {{ section.settings.sma_subheading_font | font_face: font_display: 'swap' }}
+
+  #sma-section-{{ section.id }} {
+    --bg-color: {{ section.settings.sma_background_color }};
+    --bg-gradient: {{ section.settings.sma_background_gradient }};
+    --padding-top: {{ section.settings.sma_padding_top }}px;
+    --padding-bottom: {{ section.settings.sma_padding_bottom }}px;
+    --margin-top: {{ section.settings.sma_margin_top }}px;
+    --margin-bottom: {{ section.settings.sma_margin_bottom }}px;
+    --border-thick: {{ section.settings.sma_border_thickness }}px;
+    --border-color: {{ section.settings.sma_border_color }};
+    --border-round: {{ section.settings.sma_border_radius }}px;
+    --heading-color: {{ section.settings.sma_heading_color }};
+    --subheading-color: {{ section.settings.sma_subheading_color }};
+    --heading-sz: {{ section.settings.sma_heading_size }}px;
+    --subheading-sz: {{ section.settings.sma_subheading_size }}px;
+    --card-radius: {{ section.settings.sma_card_radius }}px;
+    --card-gap: {{ section.settings.sma_card_gap }}px;
+    --nav-bg: {{ section.settings.sma_nav_bg }};
+    --nav-icon: {{ section.settings.sma_nav_icon }};
+    --nav-size: {{ section.settings.sma_nav_size }}px;
+    --nav-radius: {{ section.settings.sma_nav_radius }}%;
+    --play-bg: {{ section.settings.sma_play_bg | color_modify: 'alpha', 0.65 }};
+    --play-hover: {{ section.settings.sma_play_hover }};
+    --play-icon: {{ section.settings.sma_play_icon }};
+    --play-size: {{ section.settings.sma_play_size }}px;
+    --active-scale: {{ section.settings.sma_active_scale }};
+  }
+
+  @media (max-width: 768px) {
+    #sma-section-{{ section.id }} {
+      --heading-sz: {{ section.settings.sma_heading_size_mobile }}px;
+      --subheading-sz: {{ section.settings.sma_subheading_size_mobile }}px;
+      --nav-size: {{ section.settings.sma_nav_size_mobile }}px;
+    }
+  }
+
+  .sma-vg-wrapper-{{ section.id }} {
+    padding-top: var(--padding-top);
+    padding-bottom: var(--padding-bottom);
+    margin-top: var(--margin-top);
+    margin-bottom: var(--margin-bottom);
+    {% if section.settings.sma_background_gradient != blank %}
+      background: var(--bg-gradient);
+    {% else %}
+      background-color: var(--bg-color);
+    {% endif %}
+    {% if section.settings.sma_full_viewport %}
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    {% else %}
+      min-height: {{ section.settings.sma_height }}px;
+    {% endif %}
+    border: var(--border-thick) solid var(--border-color);
+    border-radius: var(--border-round);
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .sma-vg-container-{{ section.id }} {
+    margin: 0 auto;
+    padding: 0 40px;
+    box-sizing: border-box;
+    {% if section.settings.sma_full_width %}
+      width: 100%;
+      max-width: 100%;
+    {% else %}
+      width: 100%;
+      max-width: {{ section.settings.sma_width }}px;
+    {% endif %}
+  }
+
+  @media (max-width: 768px) {
+    .sma-vg-container-{{ section.id }} {
+      padding: 0 16px;
+    }
+  }
+
+  .sma-vg-header-{{ section.id }} {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .sma-vg-heading-{{ section.id }} {
+    font-family: {{ section.settings.sma_heading_font.family }}, {{ section.settings.sma_heading_font.fallback_families }};
+    font-weight: {{ section.settings.sma_heading_font.weight }};
+    font-size: var(--heading-sz);
+    color: var(--heading-color);
+    line-height: 1.15;
+    margin: 0 0 12px;
+  }
+
+  .sma-vg-subheading-{{ section.id }} {
+    font-family: {{ section.settings.sma_subheading_font.family }}, {{ section.settings.sma_subheading_font.fallback_families }};
+    font-weight: {{ section.settings.sma_subheading_font.weight }};
+    font-size: var(--subheading-sz);
+    color: var(--subheading-color);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .sma-vg-carousel-area-{{ section.id }} {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+
+  .sma-vg-track-{{ section.id }} {
+    display: flex;
+    gap: var(--card-gap);
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    width: 100%;
+    padding: 30px 20px;
+    align-items: center;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 20px;
+    scroll-padding-right: 20px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .sma-vg-track-{{ section.id }}::-webkit-scrollbar {
+    display: none;
+  }
+
+  {% assign cards_visible = section.settings.sma_cards_per_view | plus: 0.0 %}
+  .sma-vg-card-{{ section.id }} {
+    flex: 0 0 calc({{ 100.0 | divided_by: cards_visible }}% - (var(--card-gap) * {{ cards_visible | minus: 1.0 }} / {{ cards_visible }}));
+    position: relative;
+    border-radius: var(--card-radius);
+    overflow: hidden;
+    background: #e5e5e5;
+    transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    aspect-ratio: {{ section.settings.sma_video_ratio }};
+    min-width: 160px;
+    cursor: pointer;
+    scroll-snap-align: center;    
+  }
+
+  .sma-vg-card-{{ section.id }}.sma-vg-active {
+    transform: scale(var(--active-scale));
+    z-index: 5;
+  }
+
+  @media (max-width: 1024px) {
+    .sma-vg-card-{{ section.id }} {
+      flex: 0 0 calc(33.333% - (var(--card-gap) * 2 / 3));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .sma-vg-card-{{ section.id }} {
+      flex: 0 0 calc(65%);
+    }
+  }
+
+  .sma-vg-media-{{ section.id }} {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .sma-vg-play-{{ section.id }} {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: var(--play-size);
+    height: var(--play-size);
+    background: var(--play-bg);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--play-icon);
+    cursor: pointer;
+    z-index: 3;
+    backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+    border: none;
+    padding: 0;
+  }
+
+  .sma-vg-play-{{ section.id }}:hover {
+    background: var(--play-hover);
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+
+  .sma-vg-play-{{ section.id }} svg {
+    width: calc(var(--play-size) * 0.38);
+    height: calc(var(--play-size) * 0.38);
+  }
+
+  .sma-vg-play-{{ section.id }} .sma-vg-icon-play {
+    margin-left: 3px;
+  }
+
+  .sma-vg-placeholder-{{ section.id }} {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    opacity: 0.3;
+    color: #888;
+  }
+
+  {% if section.settings.sma_show_nav %}
+    .sma-vg-nav-{{ section.id }} {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: var(--nav-size);
+      height: var(--nav-size);
+      background: var(--nav-bg);
+      border: 1px solid rgba(0,0,0,0.08);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      color: var(--nav-icon);
+      border-radius: var(--nav-radius);
+      transition: all 0.3s;
+      padding: 0;
+    }
+
+    .sma-vg-nav-{{ section.id }} svg {
+      width: calc(var(--nav-size) * 0.4);
+      height: calc(var(--nav-size) * 0.4);
+    }
+
+    .sma-vg-nav-{{ section.id }}:hover {
+      box-shadow: 0 4px 18px rgba(0,0,0,0.16);
+    }
+
+    .sma-vg-prev-{{ section.id }} {
+      left: -5px;
+    }
+
+    .sma-vg-next-{{ section.id }} {
+      right: -5px;
+    }
+
+    @media (min-width: 769px) {
+      .sma-vg-prev-{{ section.id }} {
+        left: calc(var(--nav-size) / -2);
+      }
+      .sma-vg-next-{{ section.id }} {
+        right: calc(var(--nav-size) / -2);
+      }
+    }
+  {% endif %}
+{%- endstyle -%}
+
+<div id="sma-section-{{ section.id }}" class="sma-vg-wrapper-{{ section.id }}">
+  <div class="sma-vg-container-{{ section.id }}">
+
+    {% if section.settings.sma_heading != blank or section.settings.sma_subheading != blank %}
+      <div class="sma-vg-header-{{ section.id }}">
+        {% if section.settings.sma_heading != blank %}
+          <h2 class="sma-vg-heading-{{ section.id }}">{{ section.settings.sma_heading }}</h2>
+        {% endif %}
+        {% if section.settings.sma_subheading != blank %}
+          <p class="sma-vg-subheading-{{ section.id }}">{{ section.settings.sma_subheading }}</p>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="sma-vg-carousel-area-{{ section.id }}">
+
+      {% if section.settings.sma_show_nav %}
+        <button class="sma-vg-nav-{{ section.id }} sma-vg-prev-{{ section.id }}" aria-label="Previous" onclick="smaVgScroll_{{ section.id | replace: '-', '_' }}('prev')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+        </button>
+        <button class="sma-vg-nav-{{ section.id }} sma-vg-next-{{ section.id }}" aria-label="Next" onclick="smaVgScroll_{{ section.id | replace: '-', '_' }}('next')">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      {% endif %}
+
+      <div class="sma-vg-track-{{ section.id }}" id="sma-vg-track-{{ section.id }}">
+        {% for block in section.blocks %}
+          <div class="sma-vg-card-{{ section.id }}{% if forloop.index == 3 %} sma-vg-active{% endif %}" data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+
+            {% if block.settings.sma_video %}
+              <video
+                class="sma-vg-media-{{ section.id }}"
+                loop
+                muted
+                playsinline
+                preload="metadata">
+                <source src="{{ block.settings.sma_video.sources[1].url }}" type="video/mp4">
+              </video>
+            {% elsif block.settings.sma_cover_image %}
+              <img
+                class="sma-vg-media-{{ section.id }}"
+                src="{{ block.settings.sma_cover_image | image_url: width: 600 }}"
+                alt="{{ block.settings.sma_cover_image.alt | default: 'Video thumbnail' }}"
+                loading="lazy">
+            {% else %}
+              <img
+                class="sma-vg-media-{{ section.id }}"
+                src="https://placeholder.co/400x600/DCDCDC/AAAAAA?text=Video"
+                alt="Video Placeholder">
+              <svg class="sma-vg-placeholder-{{ section.id }}" viewBox="0 0 24 24" fill="currentColor"><path d="M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4zM4 18V6.47L5.76 10H4v2h16v-2h-.76L21 6.47V18H4z"/><path d="M10 8l6 4-6 4z"/></svg>
+            {% endif %}
+
+            <button class="sma-vg-play-{{ section.id }}" onclick="smaVgToggle_{{ section.id | replace: '-', '_' }}(this)">
+              <svg class="sma-vg-icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              <svg class="sma-vg-icon-pause" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+          </div>
+        {% endfor %}
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+  (function(){
+    var sid = '{{ section.id }}';
+    var track = document.getElementById('sma-vg-track-' + sid);
+    if (!track) return;
+
+    var cards = Array.from(track.querySelectorAll('.sma-vg-card-' + sid));
+    var totalCards = cards.length;
+    if (!totalCards) return;
+
+    var prevBtn = track.parentElement.querySelector('.sma-vg-prev-' + sid);
+    var nextBtn = track.parentElement.querySelector('.sma-vg-next-' + sid);
+    var videoTimer = null;
+
+    function getCenter() {
+      var cx = track.getBoundingClientRect().left + track.offsetWidth / 2;
+      var nearest = null, nearestDist = Infinity;
+      cards.forEach(function(c) {
+        var r = c.getBoundingClientRect();
+        var d = Math.abs((r.left + r.width / 2) - cx);
+        if (d < nearestDist) { nearestDist = d; nearest = c; }
+      });
+      return nearest;
+    }
+
+    function updateArrows() {
+      if (prevBtn) {
+        if (track.scrollLeft <= 5) {
+          prevBtn.style.opacity = '0';
+          prevBtn.style.pointerEvents = 'none';
+        } else {
+          prevBtn.style.opacity = '1';
+          prevBtn.style.pointerEvents = 'auto';
+        }
+      }
+      if (nextBtn) {
+        if (Math.ceil(track.scrollLeft + track.clientWidth) >= track.scrollWidth - 5) {
+          nextBtn.style.opacity = '0';
+          nextBtn.style.pointerEvents = 'none';
+        } else {
+          nextBtn.style.opacity = '1';
+          nextBtn.style.pointerEvents = 'auto';
+        }
+      }
+    }
+
+    function highlightCenter() {
+      var active = getCenter();
+      cards.forEach(function(c) { c.classList.toggle('sma-vg-active', c === active); });
+      updateArrows();
+    }
+
+    function pauseInactiveVideos() {
+      var active = getCenter();
+      cards.forEach(function(c) {
+        var vid = c.querySelector('video');
+        if (vid && c !== active) {
+          vid.pause();
+          var pi = c.querySelector('.sma-vg-icon-play');
+          var pa = c.querySelector('.sma-vg-icon-pause');
+          if (pi) pi.style.display = 'block';
+          if (pa) pa.style.display = 'none';
+        }
+      });
+    }
+
+    function updateActive() {
+      highlightCenter();
+      pauseInactiveVideos();
+    }
+
+    function scrollToCard(card, animate) {
+      if (!card) return;
+      var idx = cards.indexOf(card);
+      var target;
+
+      if (idx === 0) {
+        target = 0;
+      } else if (idx === totalCards - 1) {
+        target = track.scrollWidth - track.clientWidth;
+      } else {
+        var cx = track.getBoundingClientRect().left + track.offsetWidth / 2;
+        var r = card.getBoundingClientRect();
+        var offset = (r.left + r.width / 2) - cx;
+        target = track.scrollLeft + offset;
+      }
+      target = Math.max(0, Math.min(target, track.scrollWidth - track.clientWidth));
+
+      if (animate) {
+        track.scrollTo({ left: target, behavior: 'smooth' });
+      } else {
+        track.scrollLeft = target;
+        updateActive();
+      }
+    }
+
+    function initScroll() {
+      var mid = Math.floor(totalCards / 2);
+      scrollToCard(cards[mid], false);
+    }
+
+    setTimeout(initScroll, 100);
+    window.addEventListener('resize', function() { setTimeout(initScroll, 60); });
+
+    track.addEventListener('scroll', function() {
+      requestAnimationFrame(highlightCenter);
+      clearTimeout(videoTimer);
+      videoTimer = setTimeout(pauseInactiveVideos, 200);
+    }, { passive: true });
+
+    window['smaVgScroll_' + sid.replace(/-/g, '_')] = function(dir) {
+      if (!cards.length) return;
+      var active = getCenter();
+      var idx = cards.indexOf(active);
+      var nextIdx = dir === 'next' ? idx + 1 : idx - 1;
+      nextIdx = Math.max(0, Math.min(nextIdx, totalCards - 1));
+      scrollToCard(cards[nextIdx], true);
+    };
+
+    window['smaVgToggle_' + sid.replace(/-/g, '_')] = function(btn) {
+      var card = btn.closest('.sma-vg-card-' + sid);
+      if (!card) return;
+      var vid = card.querySelector('video');
+      if (!vid) return;
+      if (vid.paused) {
+        vid.play();
+        btn.querySelector('.sma-vg-icon-play').style.display = 'none';
+        btn.querySelector('.sma-vg-icon-pause').style.display = 'block';
+      } else {
+        vid.pause();
+        btn.querySelector('.sma-vg-icon-play').style.display = 'block';
+        btn.querySelector('.sma-vg-icon-pause').style.display = 'none';
+      }
+    };
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "SMA Video Gallery",
+  "settings": [
+    {
+      "type": "header",
+      "content": "📌 Layout Options"
+    },
+    {
+      "type": "range",
+      "id": "sma_width",
+      "label": "Section Max Width",
+      "min": 800,
+      "max": 1800,
+      "step": 50,
+      "unit": "px",
+      "default": 1400
+    },
+    {
+      "type": "range",
+      "id": "sma_height",
+      "label": "Section Min Height",
+      "min": 0,
+      "max": 1200,
+      "step": 50,
+      "unit": "px",
+      "default": 400
+    },
+    {
+      "type": "checkbox",
+      "id": "sma_full_width",
+      "label": "Full Width",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "sma_full_viewport",
+      "label": "Full Viewport (100vh)",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "sma_padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "sma_padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "sma_margin_top",
+      "label": "Margin Top",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "sma_margin_bottom",
+      "label": "Margin Bottom",
+      "min": 0,
+      "max": 150,
+      "step": 5,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "🎨 Section Aesthetics"
+    },
+    {
+      "type": "color",
+      "id": "sma_background_color",
+      "label": "Background Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color_background",
+      "id": "sma_background_gradient",
+      "label": "Gradient Background"
+    },
+    {
+      "type": "range",
+      "id": "sma_border_thickness",
+      "label": "Section Border Thickness",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "sma_border_color",
+      "label": "Section Border Color",
+      "default": "#000000"
+    },
+    {
+      "type": "range",
+      "id": "sma_border_radius",
+      "label": "Section Roundness",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "📝 Heading Typography"
+    },
+    {
+      "type": "text",
+      "id": "sma_heading",
+      "label": "Heading",
+      "default": "Video gallery"
+    },
+    {
+      "type": "color",
+      "id": "sma_heading_color",
+      "label": "Heading Color",
+      "default": "#111111"
+    },
+    {
+      "type": "font_picker",
+      "id": "sma_heading_font",
+      "label": "Heading Font",
+      "default": "sans-serif"
+    },
+    {
+      "type": "range",
+      "id": "sma_heading_size",
+      "label": "Heading Size (Desktop)",
+      "min": 20,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 48
+    },
+    {
+      "type": "range",
+      "id": "sma_heading_size_mobile",
+      "label": "Heading Size (Mobile)",
+      "min": 16,
+      "max": 80,
+      "step": 1,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "header",
+      "content": "📝 Subheading Typography"
+    },
+    {
+      "type": "text",
+      "id": "sma_subheading",
+      "label": "Subheading",
+      "default": "Toniebox brings back simple joy — stories, songs, and laughter shared together."
+    },
+    {
+      "type": "color",
+      "id": "sma_subheading_color",
+      "label": "Subheading Color",
+      "default": "#666666"
+    },
+    {
+      "type": "font_picker",
+      "id": "sma_subheading_font",
+      "label": "Subheading Font",
+      "default": "sans-serif"
+    },
+    {
+      "type": "range",
+      "id": "sma_subheading_size",
+      "label": "Subheading Size (Desktop)",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "sma_subheading_size_mobile",
+      "label": "Subheading Size (Mobile)",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 14
+    },
+    {
+      "type": "header",
+      "content": "🎞️ Carousel Configuration"
+    },
+    {
+      "type": "select",
+      "id": "sma_cards_per_view",
+      "label": "Cards Visible (Desktop)",
+      "options": [
+        { "value": "3", "label": "3 Cards" },
+        { "value": "3.5", "label": "3.5 Cards" },
+        { "value": "4", "label": "4 Cards" },
+        { "value": "4.5", "label": "4.5 Cards" },
+        { "value": "5", "label": "5 Cards" },
+        { "value": "5.5", "label": "5.5 Cards" },
+        { "value": "6", "label": "6 Cards" }
+      ],
+      "default": "5"
+    },
+    {
+      "type": "range",
+      "id": "sma_card_gap",
+      "label": "Gap Between Cards",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "sma_video_ratio",
+      "label": "Card Aspect Ratio",
+      "options": [
+        { "value": "1/1", "label": "1:1 Square" },
+        { "value": "3/4", "label": "3:4 Portrait" },
+        { "value": "4/5", "label": "4:5 Portrait" },
+        { "value": "9/16", "label": "9:16 Tall" }
+      ],
+      "default": "3/4"
+    },
+    {
+      "type": "range",
+      "id": "sma_card_radius",
+      "label": "Card Roundness",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "select",
+      "id": "sma_active_scale",
+      "label": "Active Card Scale",
+      "options": [
+        { "value": "1", "label": "No Scale" },
+        { "value": "1.05", "label": "1.05x" },
+        { "value": "1.1", "label": "1.1x" },
+        { "value": "1.15", "label": "1.15x" },
+        { "value": "1.2", "label": "1.2x" }
+      ],
+      "default": "1.1"
+    },
+    {
+      "type": "header",
+      "content": "▶️ Play Button"
+    },
+    {
+      "type": "range",
+      "id": "sma_play_size",
+      "label": "Play Button Size",
+      "min": 24,
+      "max": 100,
+      "step": 2,
+      "unit": "px",
+      "default": 50
+    },
+    {
+      "type": "color",
+      "id": "sma_play_bg",
+      "label": "Play Button Background",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "sma_play_hover",
+      "label": "Play Button Hover BG",
+      "default": "#333333"
+    },
+    {
+      "type": "color",
+      "id": "sma_play_icon",
+      "label": "Play Icon Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": "🔄 Navigation Arrows"
+    },
+    {
+      "type": "checkbox",
+      "id": "sma_show_nav",
+      "label": "Show Navigation Arrows",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "sma_nav_size",
+      "label": "Arrow Size (Desktop)",
+      "min": 20,
+      "max": 80,
+      "step": 2,
+      "unit": "px",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "sma_nav_size_mobile",
+      "label": "Arrow Size (Mobile)",
+      "min": 20,
+      "max": 60,
+      "step": 2,
+      "unit": "px",
+      "default": 32
+    },
+    {
+      "type": "color",
+      "id": "sma_nav_bg",
+      "label": "Arrow Background",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "sma_nav_icon",
+      "label": "Arrow Icon Color",
+      "default": "#333333"
+    },
+    {
+      "type": "range",
+      "id": "sma_nav_radius",
+      "label": "Arrow Roundness (%)",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "unit": "%",
+      "default": 50
+    }
+  ],
+  "blocks": [
+    {
+      "type": "video_item",
+      "name": "Video Card",
+      "settings": [
+        {
+          "type": "video",
+          "id": "sma_video",
+          "label": "Video"
+        },
+        {
+          "type": "image_picker",
+          "id": "sma_cover_image",
+          "label": "Cover Image (optional, used if no video)"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "SMA Video Gallery 1",
+      "blocks": [
+        { "type": "video_item" },
+        { "type": "video_item" },
+        { "type": "video_item" },
+        { "type": "video_item" },
+        { "type": "video_item" },
+        { "type": "video_item" },
+        { "type": "video_item" }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+  
